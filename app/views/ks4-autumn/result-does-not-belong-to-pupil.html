@@ -1,0 +1,24 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Report a result that does not belong to a pupil" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+{{ govukBackLink({
+  text: "Back",
+  href: "request-result-issues"
+}) }}
+{% endblock %}
+
+{% block content %}
+<form method="get" action="result-does-not-belong-to-pupil2.html" novalidate="">
+  <div class="govuk-form-group">
+    <h1 class="govuk-label-wrapper">
+      <label class="govuk-label govuk-label--l" for="student-name">What is the name of the pupil the result does not belong to?</label>
+    </h1>
+    <div class="govuk-hint" id="student-name-hint">Start typing to search by name, UPN, CYPMD ID or date of birth. You can only search for pupils who have results.</div>
+    <input class="govuk-input" id="student-name" name="studentName" type="text" aria-describedby="student-name-hint">
+  </div>
+  <button type="submit" class="govuk-button" data-module="govuk-button">Continue</button>
+</form>
+{% endblock %}

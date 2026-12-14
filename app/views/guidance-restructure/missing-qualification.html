@@ -1,0 +1,55 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Report a missing qualification" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+{{ govukBackLink({
+  text: "Back",
+  href: "request-result-issues"
+}) }}
+{% endblock %}
+
+{% block content %}
+<form method="get" action="missing-qualification2.html" novalidate="" id="cohort-impact-form">
+  <fieldset class="govuk-fieldset" aria-describedby="cohort-impact-hint">
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+      <h1 class="govuk-fieldset__heading">Does the incorrect grade affect the whole cohort?</h1>
+    </legend>
+    <div id="cohort-impact-hint" class="govuk-hint">Select one option</div>
+    <div class="govuk-radios" data-module="govuk-radios">
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="cohort-impact-yes" name="CohortImpact" type="radio" value="Yes" aria-describedby="cohort-impact-yes-hint" checked>
+        <label class="govuk-label govuk-radios__label" for="cohort-impact-yes">Yes</label>
+        <div class="govuk-hint govuk-radios__hint" id="cohort-impact-yes-hint">Provide an example of one student</div>
+      </div>
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="cohort-impact-no" name="CohortImpact" type="radio" value="No" aria-describedby="cohort-impact-no-hint">
+        <label class="govuk-label govuk-radios__label" for="cohort-impact-no">No</label>
+        <div class="govuk-hint govuk-radios__hint" id="cohort-impact-no-hint">Complete a separate enquiry for each student affected</div>
+      </div>
+    </div><br/><br/>
+    <button type="submit" class="govuk-button" data-module="govuk-button">Continue</button>
+    
+  </fieldset>
+</form>
+<script>
+(function () {
+  var form = document.getElementById('cohort-impact-form');
+  var pageMap = {
+    Yes: 'missing-qualification2.html',
+    No: 'missing-qualification2a.html'
+  };
+
+  form.addEventListener('submit', function (event) {
+    var selected = form.querySelector('input[name="CohortImpact"]:checked');
+    var target = selected && pageMap[selected.value];
+
+    if (target) {
+      event.preventDefault();
+      window.location.href = target;
+    }
+  });
+})();
+</script>
+{% endblock %}

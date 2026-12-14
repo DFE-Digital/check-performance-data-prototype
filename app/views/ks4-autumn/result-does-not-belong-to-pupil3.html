@@ -1,0 +1,29 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Report a result that does not belong to a pupil" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+{{ govukBackLink({
+  text: "Back",
+  href: "result-does-not-belong-to-pupil2"
+}) }}
+{% endblock %}
+
+{% block content %}
+<form method="get" action="summary-result-does-not-belong-to-pupil.html" novalidate="">
+  <span class="govuk-caption-l">Result does not belong to student</span>
+  <h1 class="govuk-heading-xl">Additional information (optional)</h1>
+  <p class="govuk-body">If there is more than one result that does not belong to the student, you can enter the QAN and grade for each result below. You can also provide us with any additional information to support your query if you need to.</p>
+  <div class="govuk-form-group govuk-character-count" data-module="govuk-character-count" data-maxlength="250">
+    <label class="govuk-label govuk-visually-hidden" for="additional-information">Additional information (optional)</label>
+    <textarea class="govuk-textarea govuk-js-character-count" id="additional-information" name="additionalInformation" rows="5" maxlength="250" aria-describedby="additional-information-info"></textarea>
+    <div id="additional-information-info" class="govuk-hint govuk-character-count__message govuk-visually-hidden">
+      You can enter up to 1000 characters
+    </div>
+    <div class="govuk-hint govuk-character-count__message govuk-character-count__status" aria-hidden="true">You have 250 characters remaining</div>
+    <div class="govuk-character-count__sr-status govuk-visually-hidden" aria-live="polite">You have 250 characters remaining</div>
+  </div>
+  <button type="submit" class="govuk-button" data-module="govuk-button">Continue</button>
+</form>
+{% endblock %}

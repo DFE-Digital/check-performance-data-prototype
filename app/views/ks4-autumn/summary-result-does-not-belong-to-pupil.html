@@ -1,0 +1,69 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Summary of result enquiry for Billy B" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+{{ govukBackLink({
+  text: "Back",
+  href: "result-does-not-belong-to-pupil3"
+}) }}
+{% endblock %}
+
+{% block content %}
+<span class="govuk-caption-l">Check details</span>
+<h1 class="govuk-heading-xl">Summary of result enquiry for Billy B</h1>
+
+<dl class="govuk-summary-list">
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">DfE number</dt>
+    <dd class="govuk-summary-list__value">1234567</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Key stage</dt>
+    <dd class="govuk-summary-list__value">16 to 19</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Enquiry type</dt>
+    <dd class="govuk-summary-list__value">Result does not belong to student</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Student name</dt>
+    <dd class="govuk-summary-list__value">Billy B</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">CYPMD ID</dt>
+    <dd class="govuk-summary-list__value">1596410810</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Qualification number (QAN)</dt>
+    <dd class="govuk-summary-list__value">60323656</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Qualification name and subject</dt>
+    <dd class="govuk-summary-list__value">GCSE (9-1) Art&amp;Des : Fine Art</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Session</dt>
+    <dd class="govuk-summary-list__value">S2024</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Current grade</dt>
+    <dd class="govuk-summary-list__value">9</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Additional information</dt>
+    <dd class="govuk-summary-list__value">Test</dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="result-does-not-belong-to-pupil3">Change<span class="govuk-visually-hidden"> additional information</span></a>
+    </dd>
+  </div>
+</dl>
+
+<form method="post" action="result-enquiry-confirmation" novalidate="">
+  <button type="submit" class="govuk-button" data-module="govuk-button">Submit request</button>
+</form>
+<p class="govuk-body">
+  <a class="govuk-link" href="request-result-issues">Cancel and go back to create a new enquiry</a>
+</p>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Report an incorrect grade" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+{{ govukBackLink({
+  text: "Back",
+  href: "request-result-issues"
+}) }}
+{% endblock %}
+
+{% block content %}
+<h1 class="govuk-heading-xl">Check your second late results file before you report an incorrect grade</h1>
+<div class="govuk-inset-text">
+  Nearly all incorrect grades are updated in the second late results file. We will email you in late November to let you know it's available.
+</div>
+<a href="incorrect-grade2.html" role="button" draggable="false" class="govuk-button" data-module="govuk-button">Continue</a>
+{% endblock %}

@@ -1,0 +1,57 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Provide the missing qualification details" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+{{ govukBackLink({
+  text: "Back",
+  href: "request-result-issues"
+}) }}
+{% endblock %}
+
+{% block content %}
+<h1 class="govuk-heading-l">Provide the missing qualification details</h1>
+
+<div class="govuk-summary-card">
+  <div class="govuk-summary-card__title-wrapper">
+    <h2 class="govuk-summary-card__title">Student details</h2>
+  </div>
+  <div class="govuk-summary-card__content">
+    <dl class="govuk-summary-list">
+      <div class="govuk-summary-list__row">
+        <dt class="govuk-summary-list__key">Student name</dt>
+        <dd class="govuk-summary-list__value">Billy B</dd>
+      </div>
+      <div class="govuk-summary-list__row">
+        <dt class="govuk-summary-list__key">CYPMD ID</dt>
+        <dd class="govuk-summary-list__value">1606464434</dd>
+      </div>
+    </dl>
+  </div>
+</div>
+
+<form method="get" action="missing-qualification5.html" novalidate="">
+  <div class="govuk-form-group">
+    <label class="govuk-label govuk-label--m" for="awarding-organisation">Select awarding organisation (AO) name</label>
+    <select class="govuk-select govuk-!-width-full" id="awarding-organisation" name="awardingOrganisation">
+      <option value="" selected>Select</option>
+      <option value="AQA">AQA</option>
+      <option value="Pearson">Pearson</option>
+      <option value="OCR">OCR</option>
+      <option value="WJEC">WJEC</option>
+      <option value="CCEA">CCEA</option>
+    </select>
+  </div>
+  <div class="govuk-form-group">
+    <label class="govuk-label govuk-label--m" for="qualification-number">Select the Qualification Number (QAN)</label>
+    <select class="govuk-select govuk-!-width-full" id="qualification-number" name="qualificationNumber">
+      <option value="" selected>Select</option>
+      <option value="6037116X">6037116X</option>
+      <option value="60181576">60181576</option>
+      <option value="60180882">60180882</option>
+    </select>
+  </div>
+  <button type="submit" class="govuk-button" data-module="govuk-button">Continue</button>
+</form>
+{% endblock %}

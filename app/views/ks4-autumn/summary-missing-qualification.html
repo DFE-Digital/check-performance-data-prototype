@@ -1,0 +1,103 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Summary of result enquiry for Billy B" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+{{ govukBackLink({
+  text: "Back",
+  href: "provide-add-info-missing-qualification"
+}) }}
+{% endblock %}
+
+{% block content %}
+<span class="govuk-caption-l">Check details</span>
+<h1 class="govuk-heading-xl">Summary of result enquiry for Billy B</h1>
+
+<dl class="govuk-summary-list">
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">DfE number</dt>
+    <dd class="govuk-summary-list__value">4023</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Key stage</dt>
+    <dd class="govuk-summary-list__value">16 to 19</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Enquiry type</dt>
+    <dd class="govuk-summary-list__value">Missing qualification</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Student name</dt>
+    <dd class="govuk-summary-list__value">Billy B</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">CYPMD ID</dt>
+    <dd class="govuk-summary-list__value">1596410810</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Awarding Organisation (AO) name</dt>
+    <dd class="govuk-summary-list__value">IBO</dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="missing-qualification4">Change<span class="govuk-visually-hidden"> awarding organisation</span></a>
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Qualification number (QAN)</dt>
+    <dd class="govuk-summary-list__value">60323656</dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="missing-qualification4">Change<span class="govuk-visually-hidden"> qualification number</span></a>
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Qualification name and subject</dt>
+    <dd class="govuk-summary-list__value">IBO Level 3 Certificate in HL Sports, Exercise and Health Science</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Syllabus code</dt>
+    <dd class="govuk-summary-list__value">NA</dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="missing-qualification5">Change<span class="govuk-visually-hidden"> syllabus code</span></a>
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Graded exam</dt>
+    <dd class="govuk-summary-list__value">No</dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Award date</dt>
+    <dd class="govuk-summary-list__value">11/12/2025</dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="missing-qualification5">Change<span class="govuk-visually-hidden"> award date</span></a>
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">NCN</dt>
+    <dd class="govuk-summary-list__value">123</dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="missing-qualification5">Change<span class="govuk-visually-hidden"> National Centre Number</span></a>
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Grade achieved</dt>
+    <dd class="govuk-summary-list__value">R</dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="missing-qualification5">Change<span class="govuk-visually-hidden"> grade achieved</span></a>
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">Additional information</dt>
+    <dd class="govuk-summary-list__value">Test</dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="provide-add-info-missing-qualification">Change<span class="govuk-visually-hidden"> additional information</span></a>
+    </dd>
+  </div>
+</dl>
+
+<form method="post" action="result-enquiry-confirmation" novalidate="">
+  <button type="submit" class="govuk-button" data-module="govuk-button">Submit request</button>
+</form>
+<p class="govuk-body">
+  <a class="govuk-link" href="request-result-issues">Cancel and go back to create a new enquiry</a>
+</p>
+{% endblock %}

@@ -1,0 +1,93 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Provide the missing qualification details for Billy B" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+{{ govukBackLink({
+  text: "Back",
+  href: "missing-qualification4"
+}) }}
+{% endblock %}
+
+{% block content %}
+<h1 class="govuk-heading-l">Provide the missing qualification details for Billy B</h1>
+
+<div class="govuk-summary-card">
+  <div class="govuk-summary-card__title-wrapper">
+    <h2 class="govuk-summary-card__title">Student details</h2>
+  </div>
+  <div class="govuk-summary-card__content">
+    <dl class="govuk-summary-list">
+      <div class="govuk-summary-list__row">
+        <dt class="govuk-summary-list__key">Student name</dt>
+        <dd class="govuk-summary-list__value">Billy B</dd>
+      </div>
+      <div class="govuk-summary-list__row">
+        <dt class="govuk-summary-list__key">CYPMD ID</dt>
+        <dd class="govuk-summary-list__value">1606464434</dd>
+      </div>
+      <div class="govuk-summary-list__row">
+        <dt class="govuk-summary-list__key">Awarding Organisation name</dt>
+        <dd class="govuk-summary-list__value">60301211</dd>
+      </div>
+      <div class="govuk-summary-list__row">
+        <dt class="govuk-summary-list__key">Qualification number</dt>
+        <dd class="govuk-summary-list__value">GCSE (9-1) Bus. Studs:Single</dd>
+      </div>
+    </dl>
+  </div>
+</div>
+
+<form method="get" action="provide-add-info-missing-qualification.html" novalidate="">
+  <div class="govuk-form-group">
+    <label class="govuk-label govuk-label--m" for="syllabus-code">Select syllabus code</label>
+    <div class="govuk-hint" id="syllabus-code-hint">Also known as a specification, subject, course, entry, or unit code</div>
+    <select class="govuk-select govuk-!-width-full" id="syllabus-code" name="syllabusCode" aria-describedby="syllabus-code-hint">
+      <option value="" selected>Select</option>
+      <option value="1BS0">1BS0</option>
+    </select>
+  </div>
+  <div class="govuk-form-group">
+    <fieldset class="govuk-fieldset" role="group" aria-describedby="award-date-hint">
+      <legend class="govuk-fieldset__legend govuk-fieldset__legend--m">Provide award date</legend>
+      <div id="award-date-hint" class="govuk-hint">For example, 20 8 2026. If you don't know the exact day enter 01.</div>
+      <div class="govuk-date-input" id="award-date">
+        <div class="govuk-date-input__item">
+          <label class="govuk-label govuk-date-input__label" for="award-date-day">Day</label>
+          <input class="govuk-input govuk-date-input__input govuk-input--width-2" id="award-date-day" name="awardDateDay" type="text" inputmode="numeric">
+        </div>
+        <div class="govuk-date-input__item">
+          <label class="govuk-label govuk-date-input__label" for="award-date-month">Month</label>
+          <input class="govuk-input govuk-date-input__input govuk-input--width-2" id="award-date-month" name="awardDateMonth" type="text" inputmode="numeric">
+        </div>
+        <div class="govuk-date-input__item">
+          <label class="govuk-label govuk-date-input__label" for="award-date-year">Year</label>
+          <input class="govuk-input govuk-date-input__input govuk-input--width-4" id="award-date-year" name="awardDateYear" type="text" inputmode="numeric">
+        </div>
+      </div>
+    </fieldset>
+  </div>
+  <div class="govuk-form-group">
+    <label class="govuk-label govuk-label--m" for="missing-grade">Select the missing grade Billy B achieved</label>
+    <select class="govuk-select govuk-!-width-full" id="missing-grade" name="missingGrade">
+      <option value="" selected>Select</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="U">U</option>
+    </select>
+  </div>
+  <div class="govuk-form-group">
+    <label class="govuk-label govuk-label--m" for="ncn">Provide National Centre Number (NCN) where exam was taken (optional)</label>
+    <input class="govuk-input govuk-input--width-10" id="ncn" name="ncn" type="text" inputmode="numeric">
+  </div>
+  <button type="submit" class="govuk-button" data-module="govuk-button">Continue</button>
+</form>
+{% endblock %}

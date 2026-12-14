@@ -1,0 +1,16 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Report a result that does not belong to a pupil" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+{{ govukBackLink({
+  text: "Back",
+  href: "request-result-issues"
+}) }}
+{% endblock %}
+
+{% block content %}
+<h1 class="govuk-heading-xl">Report a result that does not belong to a pupil</h1>
+<p class="govuk-body">You selected a result that does not belong to a pupil.</p>
+{% endblock %}

@@ -1,0 +1,65 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Incorrect grade details" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+{{ govukBackLink({
+  text: "Back",
+  href: "incorrect-grade5"
+}) }}
+{% endblock %}
+
+{% block content %}
+<form method="get" action="provide-add-info-incorrect-grade.html" novalidate="">
+  <h1 class="govuk-heading-l">Incorrect grade details</h1>
+  <dl class="govuk-summary-list">
+    <div class="govuk-summary-list__row">
+      <dt class="govuk-summary-list__key">Student name</dt>
+      <dd class="govuk-summary-list__value">Billy B</dd>
+    </div>
+    <div class="govuk-summary-list__row">
+      <dt class="govuk-summary-list__key">CYPMD ID</dt>
+      <dd class="govuk-summary-list__value">1606464434</dd>
+    </div>
+    <div class="govuk-summary-list__row">
+      <dt class="govuk-summary-list__key">Qualification number (QAN)</dt>
+      <dd class="govuk-summary-list__value">60301211</dd>
+    </div>
+    <div class="govuk-summary-list__row">
+      <dt class="govuk-summary-list__key">Qualification name and subject</dt>
+      <dd class="govuk-summary-list__value">GCSE (9-1) Bus. Studs:Single</dd>
+    </div>
+    <div class="govuk-summary-list__row">
+      <dt class="govuk-summary-list__key">Session</dt>
+      <dd class="govuk-summary-list__value">S2024</dd>
+    </div>
+    <div class="govuk-summary-list__row">
+      <dt class="govuk-summary-list__key">Current grade</dt>
+      <dd class="govuk-summary-list__value">5</dd>
+    </div>
+  </dl>
+
+  <div class="govuk-form-group">
+    <label class="govuk-label govuk-label--m" for="revised-grade">What should the revised grade be?</label>
+    <select class="govuk-select" id="revised-grade" name="revisedGrade">
+      <option value="" selected>Select revised grade</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="U">U</option>
+    </select>
+  </div>
+
+  <div class="govuk-inset-text">
+    Before you report an incorrect grade, check the second late results (issued in November) to make sure the grade is not included there.
+  </div>
+  <button type="submit" class="govuk-button" data-module="govuk-button">Continue</button>
+</form>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Report a missing qualification" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+{{ govukBackLink({
+  text: "Back",
+  href: "missing-qualification2"
+}) }}
+{% endblock %}
+
+{% block content %}
+<form method="get" action="missing-qualification4.html" novalidate="">
+  <div class="govuk-form-group">
+    <h1 class="govuk-label-wrapper">
+      <label class="govuk-label govuk-label--l" for="student-name">What is the name of one of the students from the affected cohort?</label>
+    </h1>
+    <div class="govuk-hint" id="student-name-hint">Start typing to search by name, UPN, CYPMD ID or date of birth.</div>
+    <input class="govuk-input" id="student-name" name="studentName" type="text" aria-describedby="student-name-hint">
+  </div>
+  <button type="submit" class="govuk-button" data-module="govuk-button">Continue</button>
+</form>
+{% endblock %}

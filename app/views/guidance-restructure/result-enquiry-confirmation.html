@@ -1,0 +1,48 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "Results enquiry submitted" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+<div class="govuk-phase-banner govuk-width-container">
+    <p class="govuk-phase-banner__content">
+        <strong class="govuk-tag govuk-phase-banner__content__tag">BETA</strong>
+        <span class="govuk-phase-banner__text">This is a new service - your <a href="feedback">feedback</a> will help us improve it.</span>
+    </p>
+    </div>
+
+  <!-- {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }} -->
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class=" ">
+      <div class="govuk-panel govuk-panel--confirmation" style="background-color: #00703c; text-align: center;">
+        <h1 class="govuk-panel__title">Results enquiry<br>submitted</h1>
+        <div class="govuk-panel__body">
+          Your reference number<br>
+          <strong>CYPMD_16to19_3014023_RE10005</strong>
+        </div>
+      </div>
+
+      <p class="govuk-body">We have sent you an email to confirm that you have successfully submitted an enquiry.</p>
+
+      <ul class="govuk-list govuk-list--bullet">
+        <li><a class="govuk-link" href="request-result-issues">report an issue with an exam result</a></li>
+        <li><a class="govuk-link" href="request-amendment">request an amendment to pupil data</a></li>
+        <li><a class="govuk-link" href="check-data">Return to check your performance measures data</a></li>
+      </ul>
+
+      <h2 class="govuk-heading-l">What happens next</h2>
+
+      <p class="govuk-body">After you submit your changes:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>we will review your enquiry</li>
+        <li>your performance data will be updated in the Spring, if required</li>
+      </ul>
+    </div>
+  </div>
+{% endblock %}

@@ -1,0 +1,71 @@
+{% extends "ks4-autumn/main-after-login.html" %}
+
+{% set pageName = "CYPMD help and support" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+<div class="govuk-phase-banner govuk-width-container">
+    <p class="govuk-phase-banner__content">
+        <strong class="govuk-tag govuk-phase-banner__content__tag">BETA</strong>
+        <span class="govuk-phase-banner__text">This is a new service - your <a href="feedback">feedback</a> will help us improve it.</span>
+    </p>
+    </div>
+
+ {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }} 
+{% endblock %}
+
+{% block content %}
+
+
+<form method="post" action="" novalidate="" id="whatToChangeForm">
+  <input name="__RequestVerificationToken" type="hidden" value="">
+    <fieldset class="govuk-fieldset" aria-describedby="result-issue-hint">
+      <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+        <h1 class="govuk-fieldset__heading">What issue with the results do you need to report?</h1>
+      </legend>
+      <div id="result-issue-hint" class="govuk-hint">
+              Select one option
+      </div>   
+      <div class="govuk-radios" data-module="govuk-radios" data-govuk-radios-init="">
+        <div class="govuk-radios__item">
+          <input class="govuk-radios__input" id="incorrect-grade" name="SelectedResultIssue" type="radio" value="IncorrectGrade">
+          <label for="incorrect-grade" class="govuk-label govuk-radios__label">Incorrect grade (once you have checked your second late results file in late November)</label>
+        </div>
+        <div class="govuk-radios__item">
+          <input class="govuk-radios__input" id="missing-qualification" name="SelectedResultIssue" type="radio" value="MissingQualification">
+          <label for="missing-qualification" class="govuk-label govuk-radios__label">Missing qualification</label>
+        </div>
+        <div class="govuk-radios__item">
+          <input class="govuk-radios__input" id="result-not-pupil" name="SelectedResultIssue" type="radio" value="ResultDoesNotBelongToPupil">
+          <label for="result-not-pupil" class="govuk-label govuk-radios__label">Result does not belong to pupil</label>
+        </div>
+      </div>
+      <button type="submit" class="govuk-button govuk-!-margin-top-5" data-module="govuk-button" data-govuk-button-init="">Continue</button>
+    </fieldset>
+</form>
+
+<script>
+(function () {
+  var form = document.getElementById('whatToChangeForm');
+  var pageMap = {
+    IncorrectGrade: 'incorrect-grade.html',
+    MissingQualification: 'missing-qualification.html',
+    ResultDoesNotBelongToPupil: 'result-does-not-belong-to-pupil.html'
+  };
+
+  form.addEventListener('submit', function (event) {
+    var selected = form.querySelector('input[name="SelectedResultIssue"]:checked');
+    var target = selected && pageMap[selected.value];
+
+    if (target) {
+      event.preventDefault();
+      window.location.href = target;
+    }
+  });
+})();
+</script>
+
+{% endblock %}
