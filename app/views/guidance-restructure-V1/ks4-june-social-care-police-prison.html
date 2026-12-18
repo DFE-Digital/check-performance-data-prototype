@@ -1,21 +1,109 @@
 {% extends "guidance-restructure-V1/main-after-login.html" %}
 
-{% set pageName = "Social care, police or prison involvement" %}
+{% set pageName = "Social care involvement – including police or prison" %}
 {% set currentPage = "guidance" %}
 
 {% block beforeContent %}
-  {{ govukBackLink({
-    text: "Back to removal guidance",
-    href: "/guidance-restructure-V1/ks4-june-removing-pupil"
-  }) }}
+   <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a>
+          </li>
+        </ol>
+        </nav>  
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
 {% endblock %}
 
 {% block content %}
-  <div class="govuk-grid-row">
-    <div class="govuk-grid-column-two-thirds">
+  <div>
+    <div class="govuk-grid-column-two-one">
       <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
-      <h1 class="govuk-heading-xl">Social care, police or prison involvement</h1>
-      <p class="govuk-body">Placeholder content for removal requests involving social care support, police situations or detention.</p>
+      <h1 class="govuk-heading-xl">Social care involvement – including police or prison</h1>
+      <p class="govuk-body">You can ask us to remove a pupil from your school's performance measures if their circumstances meet one or more of the situations below and you provide the required evidence.</p>
+
+      <h2 class="govuk-heading-m">Social care involvement</h2>
+      <p class="govuk-body">You can request to remove a pupil if they have been involved in a recent or ongoing situation requiring social care support, and this has seriously affected their ability to access education (in person or online) or sit all their exams.</p>
+      <p class="govuk-body">Reports from your school's internal systems (for example, CPOMS) do not count as third-party external evidence.</p>
+      <p class="govuk-body">Evidence from social services or another relevant external agency must be dated in 2026 and before exams start. It must clearly show the pupil's circumstances and how social services involvement affected their education (in school or online).</p>
+
+      <h3 class="govuk-heading-s">Evidence you must provide</h3>
+      <p class="govuk-body">You must provide all the following information and evidence, or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>external third-party evidence from social services that shows how the situation seriously affected the pupil's ability to access education (in person or online) or sit all their exams</li>
+        <li>evidence dated in 2026 and before exams started on 7 May 2026</li>
+        <li>this could include a social worker's report or multi-agency meeting minutes</li>
+      </ul>
+      <div class="govuk-inset-text">
+        <p class="govuk-body"><strong>Important:</strong> you must provide third-party external evidence. A school or college's narrative on its own will be rejected.</p>
+      </div>
+
+      <h2 class="govuk-heading-m">Police involvement</h2>
+      <p class="govuk-body">You can request to remove a pupil if they have been involved in a recent police situation and any restrictions have affected their ability to access education (in person or online), or to sit all their exams.</p>
+
+      <h3 class="govuk-heading-s">Evidence you must provide</h3>
+      <p class="govuk-body">You must provide the following information and evidence, or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>a police report that shows what restrictions were put in place and how they prevented the pupil from accessing education (in person or online) or sitting all their exams</li>
+        <li>any other evidence to support your request, for example, how the situation affected the pupil, if applicable</li>
+      </ul>
+      <div class="govuk-inset-text">
+        <p class="govuk-body"><strong>Important:</strong> you must provide a police report or your request will be rejected.</p>
+      </div>
+
+      <h2 class="govuk-heading-m">Prison, remand or secure unit</h2>
+      <p class="govuk-body">You can request to remove a pupil if they have been detained in a prison, remand centre or secure unit for at least 4 months.</p>
+      <p class="govuk-body">If the pupil was sectioned under the Mental Health Act, you must use the 'terminal or critical illness' category when you submit your request.</p>
+
+      <h3 class="govuk-heading-s">Evidence you must provide</h3>
+      <p class="govuk-body">You must provide the following information and evidence, or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>external evidence from a prison, remand centre, secure unit, the Ministry of Justice or the police showing the dates the pupil was detained (these must total at least 4 months)</li>
+        <li>if applicable, any other evidence to support your request, including details of restrictions put in place that prevented the pupil from accessing education (in person or online)</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Recommendation for raising a request</h2>
+      <p class="govuk-body">Here are some recommendations when submitting a pupil removal request under this category.</p>
+      <div class="cypmd-do cypmd-do--bordered">
+        <h3 class="govuk-heading-s cypmd-do__title"><span class="cypmd-do__icon" aria-hidden="true">✔</span> Do</h3>
+        <p class="govuk-body">Provide third-party or external evidence from social services, police or another relevant external body.</p>
+        <p class="govuk-body">This evidence must be provided. A narrative from a school or college alone is not acceptable.</p>
+        <p class="govuk-body">Provide at least one piece of evidence dated in 2026 and before the start of exams (7 May 2026).</p>
+        <p class="govuk-body">Ensure the information or evidence shows the involvement of social services, if applicable, with the pupil and their family.</p>
+        <p class="govuk-body">Information or evidence from social services must describe the situation and how it has had a severe and profound effect on the pupil's ability to access education and/or sit all exams (in school or online).</p>
+        <p class="govuk-body">Provide a police report as part of your evidence, if applicable. You will need to provide an explanation in the free text box in the CYPMD portal to support the police report.</p>
+        <p class="govuk-body">Your explanation should describe how the involvement with the police has had a severe and profound effect on the pupil's ability to access education and/or sit all exams (in school or online).</p>
+        <p class="govuk-body">Use this category to request the removal of a pupil who has been a victim of crime, as well as a pupil who is involved with the police because they have committed a crime.</p>
+        <p class="govuk-body">In addition to the police report, you must also provide an explanation in the free text box in the CYPMD portal about how the involvement with the police has had a severe and profound effect on the pupil's ability to access education and/or sit all exams (in school or online).</p>
+      </div>
+      <div class="cypmd-dont cypmd-dont--bordered govuk-!-margin-top-6">
+        <h3 class="govuk-heading-s cypmd-dont__title"><span class="cypmd-dont__icon" aria-hidden="true">✘</span> Do not</h3>
+        <p class="govuk-body">Submit a removal request without third-party or external evidence. A school or college narrative alone is not acceptable.</p>
+        <p class="govuk-body">Cut and paste various reports together, as this means the authenticity of a report cannot be verified. For example, do not submit reports with no header, no date on each page, or different documents merged together.</p>
+      </div>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a removal request.</p>
     </div>
   </div>
 {% endblock %}

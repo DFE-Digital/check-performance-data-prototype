@@ -4,18 +4,53 @@
 {% set currentPage = "guidance" %}
 
 {% block beforeContent %}
-  {{ govukBackLink({
-    text: "Back to removal guidance",
-    href: "/guidance-restructure-V1/ks4-june-removing-pupil"
-  }) }}
+  <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a>
+          </li>
+        </ol>
+        </nav> 
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
 {% endblock %}
 
 {% block content %}
-  <div class="govuk-grid-row">
-    <div class="govuk-grid-column-two-thirds">
+  <div>
+    <div class="govuk-grid-column-two-one">
       <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
-      <h1 class="govuk-heading-xl">Not on roll in January</h1>
-      <p class="govuk-body">Placeholder content for removal requests for pupils who were not on the school roll at the January census.</p>
+      <h1 class="govuk-heading-xl">Not on roll at the time of January census</h1>
+      <p class="govuk-body">For independent schools and FE colleges with 14 to 16 provision, we allocate pupils to a school or college using exam data from awarding organisations and information from the Individualised Learner Record (ILR).</p>
+      <p class="govuk-body">If we have incorrectly included pupils who are not on your roll, you can request to remove them from your school or college's performance measures.</p>
+
+      <h2 class="govuk-heading-m">Evidence you must provide</h2>
+      <p class="govuk-body">You must provide the following evidence or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>evidence that the pupil was not on roll, for example if they were a private candidate</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a removal request.</p>
     </div>
   </div>
 {% endblock %}

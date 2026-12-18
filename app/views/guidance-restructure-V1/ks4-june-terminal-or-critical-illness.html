@@ -4,18 +4,104 @@
 {% set currentPage = "guidance" %}
 
 {% block beforeContent %}
-  {{ govukBackLink({
-    text: "Back to removal guidance",
-    href: "/guidance-restructure-V1/ks4-june-removing-pupil"
-  }) }}
+  <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a>
+          </li>
+        </ol>
+        </nav>  
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
 {% endblock %}
 
 {% block content %}
-  <div class="govuk-grid-row">
-    <div class="govuk-grid-column-two-thirds">
+  <div >
+    <div class="govuk-grid-column-two-one">
       <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
       <h1 class="govuk-heading-xl">Terminal or critical illness</h1>
-      <p class="govuk-body">Placeholder content for removal requests relating to a terminal or critical illness.</p>
+    <p class="govuk-body">You must provide third-party external medical evidence from a health professional. A school or college's own account is not enough.</p>
+    <p class="govuk-body">We will reject requests that are only based on a pupil's SEND status.</p>
+    <p class="govuk-body">The evidence must meet the date requirements. If it does not, we will reject your request.</p>
+    <p class="govuk-body">Your evidence must clearly show how the illness or injury affected the pupil and their ability to access education (in person or online).</p>
+
+    <h2 class="govuk-heading-m">Terminal illness</h2>
+    <p class="govuk-body">You can request to remove a pupil from your performance measures if they have a terminal illness.</p>
+    <h3 class="govuk-heading-s">Evidence you must provide</h3>
+    <p class="govuk-body">You must provide the following information and evidence, or your request will be rejected:</p>
+    <ul class="govuk-list govuk-list--bullet">
+      <li>evidence from a medical professional confirming that the illness is terminal</li>
+    </ul>
+
+    <h2 class="govuk-heading-m">Critical illness</h2>
+    <p class="govuk-body">You can ask us to remove a pupil from your school's performance measures if they have a critical illness or condition that:</p>
+    <ul class="govuk-list govuk-list--bullet">
+      <li>has lasted, or is being investigated, for at least 12 months before KS4 exams start on 7 May 2026</li>
+      <li>has seriously affected their ability to access education or sit all their exams</li>
+    </ul>
+    <p class="govuk-body">This could include needing an organ transplant or a severe and ongoing mental illness, such as psychosis or a condition requiring long-term in-patient care.</p>
+    <h3 class="govuk-heading-s">Evidence you must provide</h3>
+    <p class="govuk-body">You must provide the following information and evidence, or your request will be rejected:</p>
+    <ul class="govuk-list govuk-list--bullet">
+      <li>evidence from a medical professional, dated in 2026 and before exams start on 7 May 2026, showing that the pupil has been unable to access education (in person or online) for prolonged periods or sit all their exams</li>
+      <li>evidence from a medical professional confirming the pupil has had, or been under investigation for, a critical illness or condition for at least 12 months before KS4 exams start on 7 May 2026</li>
+    </ul>
+    <p class="govuk-body">In some cases, one piece of medical evidence may be enough if it includes all the information needed for points 1 and 2.</p>
+
+    <h2 class="govuk-heading-m">Recent life changing illness or injury</h2>
+    <p class="govuk-body">You can ask us to remove a pupil if they have a recent diagnosis of a life-changing illness or injury that has seriously affected their ability to access education (in person or online) or sit all their exams.</p>
+    <p class="govuk-body">For example, this could include a cancer diagnosis or a limb amputation.</p>
+    <h3 class="govuk-heading-s">Evidence you must provide</h3>
+    <p class="govuk-body">You must provide the following evidence or your request will be rejected:</p>
+    <ul class="govuk-list govuk-list--bullet">
+      <li>evidence from a medical professional, dated in 2026 and before exams start on 7 May 2026, showing that the pupil has been unable to access education (in person or online) or sit all their exams</li>
+    </ul>
+
+    <h2 class="govuk-heading-m">Pupil is pregnant or given birth</h2>
+    <p class="govuk-body">If a pupil is pregnant or has recently given birth, you must provide confirmation, for example a <a class="govuk-link" href="https://www.gov.uk/government/publications/maternity-certificate-mat-b1-guidance-for-health-professionals/maternity-certificate-form-mat-b1-guidance-on-completion">MAT B1 maternity certificate</a>.</p>
+    <p class="govuk-body">You must also provide a statement explaining how the pregnancy or birth affected the pupil's ability to access education (in person or online) or sit all their exams.</p>
+
+    <h2 class="govuk-heading-m">Recommendations for raising a request</h2>
+    <p class="govuk-body">Here are some recommendations when submitting a pupil removal request under this category.</p>
+    <div class="cypmd-do cypmd-do--bordered">
+      <h3 class="govuk-heading-s cypmd-do__title"><span class="cypmd-do__icon" aria-hidden="true">✔</span> Do</h3>
+      <p class="govuk-body">Provide third-party or external medical evidence on official headed paper and electronically signed by a medical professional, clearly showing their name and job title.</p>
+      <p class="govuk-body">Provide at least one piece of third-party or external evidence dated in 2026 and before the start of exams (7 May 2026).</p>
+      <p class="govuk-body">The evidence must clearly show the severity of the impact that the illness or injury has had on the pupil and their ability to access education and/or sit all exams (in school or online).</p>
+      <p class="govuk-body">This evidence must be provided. A narrative from a school or college alone is not acceptable.</p>
+    </div>
+    <div class="cypmd-dont--bordered govuk-!-margin-top-6">
+      <h3 class="govuk-heading-s cypmd-dont__title"><span class="cypmd-dont__icon" aria-hidden="true">✘</span> Do not</h3>
+      <p class="govuk-body">Submit a removal request without third-party or external medical evidence.</p>
+      <p class="govuk-body">Provide sections of third-party or external medical evidence if they do not clearly show the impact that the illness or injury has had on the pupil and their ability to access education and/or sit all exams (in school or online).</p>
+      <p class="govuk-body">Request the removal of a pupil who has suffered from a short-term illness, for example, a viral infection that caused them to be absent from school for up to a month.</p>
+      <p class="govuk-body">Request the removal of a pupil who is receiving SEN support due to their disability, illness or injury, unless they have been diagnosed with an additional, unrelated illness or injury.</p>
+      <p class="govuk-body">Request the removal of a pupil who has an illness or injury that is managed on a daily basis and is able to access education (in school or online).</p>
+      <p class="govuk-body">Cut and paste various reports together, as this means the authenticity of a report cannot be verified. For example, do not submit reports with no header, no date on each page, or different documents merged together.</p>
+    </div>
+
+    <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+    <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a removal request.</p>
     </div>
   </div>
 {% endblock %}

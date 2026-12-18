@@ -1,21 +1,83 @@
 {% extends "guidance-restructure-V1/main-after-login.html" %}
 
-{% set pageName = "Add backs" %}
+{% set pageName = "Remove a pupil who has been added back" %}
 {% set currentPage = "guidance" %}
 
 {% block beforeContent %}
-  {{ govukBackLink({
-    text: "Back to removal guidance",
-    href: "/guidance-restructure-V1/ks4-june-removing-pupil"
-  }) }}
+  <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a>
+          </li>
+        </ol>
+        </nav>  
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
 {% endblock %}
 
 {% block content %}
-  <div class="govuk-grid-row">
-    <div class="govuk-grid-column-two-thirds">
+  <div>
+    <div class="govuk-grid-column-two-one">
       <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
-      <h1 class="govuk-heading-xl">Add backs</h1>
-      <p class="govuk-body">Placeholder content for pupils who were removed in previous years and added back this year.</p>
+      <h1 class="govuk-heading-xl">Remove a pupil who has been added back</h1>
+      <p class="govuk-body">If a pupil has been added back to your school (with inclusion status code 403), you can request for them to be removed from your performance measures due to the following circumstances:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>admitted from abroad with English not first language</li>
+        <li>pupil has died</li>
+        <li>permanently left England</li>
+      </ul>
+      <p class="govuk-body">If a pupil has been added back to your school for the 'admitted from abroad with English not first language' reason, their first admission to a school in England can be on or after 1 September 2022.</p>
+
+      <h2 class="govuk-heading-m">Completed KS4 studies this academic year in Year 11 at another school</h2>
+      <p class="govuk-body">If a pupil left your school and finished Year 11 at another school, you can ask for them to be removed from your performance measures.</p>
+      <h3 class="govuk-heading-s">Evidence you must provide</h3>
+      <p class="govuk-body">You must provide the following information or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>the DfE number of the school where accountability for the pupil should be transferred to</li>
+      </ul>
+      <div class="govuk-inset-text">
+        <p class="govuk-body"><strong>Important:</strong> the school you request to move the pupil to must have published KS4 results. You cannot request this if the pupil moved to a school without published KS4 results.</p>
+      </div>
+      <p class="govuk-body">Alternative provision (AP) settings, such as pupil referral units, AP academies and some independent schools, do not have published performance measures.</p>
+      <p class="govuk-body">This means the pupil's results will count towards the last mainstream or non-hospital special school they were on roll at the Spring census on 15 January 2026.</p>
+
+      <h2 class="govuk-heading-m">Other</h2>
+      <p class="govuk-body">From 2026, you can use a new option to request for a pupil added back to your school this year to be removed.</p>
+      <p class="govuk-body">Only use this option if:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>the pupil's situation is not covered by the options above</li>
+        <li>your school did not ask to change their year group during the June 2025 KS4 checking exercise</li>
+      </ul>
+      <p class="govuk-body">We will check our data to make sure this is correct before we decide on your request.</p>
+      <h3 class="govuk-heading-s">Evidence you must provide</h3>
+      <p class="govuk-body">You must provide the following information and evidence, or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>an explanation of why you want to remove the pupil who has been added back to your school</li>
+        <li>evidence to support your request, such as a permanent exclusion letter sent to the parent or carer, or a notification to the local authority confirming the pupil was removed from your roll</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a removal request.</p>
     </div>
   </div>
 {% endblock %}

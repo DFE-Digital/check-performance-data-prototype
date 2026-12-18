@@ -4,18 +4,71 @@
 {% set currentPage = "guidance" %}
 
 {% block beforeContent %}
-  {{ govukBackLink({
-    text: "Back to removal guidance",
-    href: "/guidance-restructure-V1/ks4-june-removing-pupil"
-  }) }}
+ <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a>
+          </li>
+        </ol>
+        </nav>  
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
 {% endblock %}
 
 {% block content %}
-  <div class="govuk-grid-row">
-    <div class="govuk-grid-column-two-thirds">
+  <div >
+    <div class="govuk-grid-column-two-one">
       <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
       <h1 class="govuk-heading-xl">Permanently left England</h1>
-      <p class="govuk-body">Placeholder content for removal requests for pupils who permanently left England.</p>
+      <p class="govuk-body">If a pupil has permanently left England and was removed from your school roll before the exam period, you can ask for them to be removed from your performance measures.</p>
+
+      <div class="govuk-inset-text">
+        <p class="govuk-body"><strong>Important:</strong> you cannot request to remove a pupil if they permanently left England and were removed from your school roll on or after 7 May 2026 (the start of the exam period).</p>
+      </div>
+
+      <h2 class="govuk-heading-m">Evidence you must provide</h2>
+      <p class="govuk-body">You must provide all the following information and evidence, or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>the country the pupil moved to</li>
+        <li>the date they were taken off your roll (this must be before 7 May 2026)</li>
+        <li>a copy of the notification you sent to the local authority confirming the pupil was removed from your roll</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Recommendations for raising a request</h2>
+      <p class="govuk-body">Here are some recommendations when submitting a pupil removal request under this category.</p>
+      <div class="cypmd-do cypmd-do--bordered">
+        <h3 class="govuk-heading-s cypmd-do__title"><span class="cypmd-do__icon" aria-hidden="true">✔</span> Do</h3>
+        <p class="govuk-body">Ensure that the pupil was removed from the roll before the start of exams (7 May 2026).</p>
+        <p class="govuk-body">Provide a copy of the removal from roll confirmation from your school or college to the local authority. If your local authority has an online system for this type of notification, you can provide screen prints.</p>
+      </div>
+      <div class="cypmd-dont cypmd-dont--bordered govuk-!-margin-top-6">
+        <h3 class="govuk-heading-s cypmd-dont__title"><span class="cypmd-dont__icon" aria-hidden="true">✘</span> Do not</h3>
+        <p class="govuk-body">Request the removal of a pupil who was removed from the roll after the start of the exams (7 May 2026).</p>
+        <p class="govuk-body">Request the removal of a pupil without providing your school or college's confirmation to the local authority that the pupil has been removed from the school or college roll.</p>
+      </div>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a removal request.</p>
     </div>
   </div>
 {% endblock %}

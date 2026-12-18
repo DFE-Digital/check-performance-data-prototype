@@ -399,6 +399,17 @@ a.white:focus {
     color: #00703c;
 }
 
+.cypmd-do--bordered {
+    border-top: 4px solid #00703c;
+}
+
 .cypmd-dont__title {
     color: #d4351c;
+}
+
+.cypmd-dont--bordered {
+    border-top: 4px solid #d4351c;
+}
+.cypmd-do, .cypmd-dont--bordered {
+    padding-top: 15px;
 }

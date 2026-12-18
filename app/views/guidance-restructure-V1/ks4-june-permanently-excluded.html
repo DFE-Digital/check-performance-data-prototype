@@ -1,21 +1,65 @@
 {% extends "guidance-restructure-V1/main-after-login.html" %}
 
-{% set pageName = "Permanently excluded" %}
+{% set pageName = "Permanently excluded from current school" %}
 {% set currentPage = "guidance" %}
 
 {% block beforeContent %}
-  {{ govukBackLink({
-    text: "Back to removal guidance",
-    href: "/guidance-restructure-V1/ks4-june-removing-pupil"
-  }) }}
+   <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a>
+          </li>
+        </ol>
+        </nav>  
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
 {% endblock %}
 
 {% block content %}
-  <div class="govuk-grid-row">
-    <div class="govuk-grid-column-two-thirds">
+  <div>
+    <div class="govuk-grid-column-two-one">
       <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
-      <h1 class="govuk-heading-xl">Permanently excluded</h1>
-      <p class="govuk-body">Placeholder content for removal requests for pupils who were permanently excluded.</p>
+      <h1 class="govuk-heading-xl">Permanently excluded from current school</h1>
+      <p class="govuk-body">If a pupil was permanently excluded before the Spring census day on 15 January 2026, you can request to remove them from your school's performance measures.</p>
+
+      <div class="govuk-inset-text">
+        <p class="govuk-body"><strong>Important:</strong> if a pupil was permanently excluded after the Spring census day on 15 January 2026, we will reject your request to remove them from your performance measures.</p>
+      </div>
+
+      <p class="govuk-body">You cannot use suspensions as a reason to remove a pupil from your school's performance measures. In the legislation, a suspension is described as a fixed-term exclusion.</p>
+
+      <h2 class="govuk-heading-m">Evidence you must provide</h2>
+      <p class="govuk-body">You must provide the following evidence or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>proof of permanent exclusion</li>
+        <li>date of permanent exclusion</li>
+        <li>DfE number of the school the pupil went on to (if this is not known, use '0000000' for the DfE number when requesting the pupil removal within the checking exercise portal)</li>
+        <li>explanation detailing why the pupil was recorded on 2026 Spring census day (15 January 2026), and, if applicable</li>
+        <li>evidence of the exclusion review outcome</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a removal request.</p>
     </div>
   </div>
 {% endblock %}
