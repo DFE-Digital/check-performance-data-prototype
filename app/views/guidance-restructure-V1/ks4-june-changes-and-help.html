@@ -1,20 +1,69 @@
 {% extends "guidance-restructure-V1/main-after-login.html" %}
 
-{% set pageName = "Changes and help" %}
+{% set pageName = "Changes since 2025" %}
 {% set currentPage = "guidance" %}
 
 {% block beforeContent %}
-  {{ govukBackLink({
-    text: "Back to KS4 June guidance",
-    href: "/guidance-restructure-V1/ks4-june"
-  }) }}
+ <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        </ol>
+        </nav> 
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
 {% endblock %}
 
 {% block content %}
-  <div class="govuk-grid-row">
-    <div class="govuk-grid-column-two-thirds">
+  <div>
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
       <h1 class="govuk-heading-xl">Changes and help</h1>
-      <p class="govuk-body">Placeholder content describing what has changed since 2025 and how to get help with the checking exercise. Replace this text with the final guidance.</p>
+      <h2 class="govuk-heading-l govuk-!-margin-top-9">Changes since 2025</h2>
+      <p class="govuk-body">We've made the following updates to the CYPMD service since last year:</p>
+      <ol class="govuk-list govuk-list--number">
+        <li>You can now request to add an unlisted pupil in the service, instead of using a separate online form</li>
+        <li>We've improved how you request to merge duplicate pupil records</li>
+        <li>The child missing education option has been updated to reflect current legislation</li>
+        <li>We've enhanced the add back removal options</li>
+        <li>There is information to help you understand when and how to submit amendment requests</li>
+        <li>CSV files are now sorted alphabetically by surname</li>
+      </ol>
+
+      <h2 class="govuk-heading-l govuk-!-margin-top-9">Get help</h2>
+      <p class="govuk-body">Who to contact for support with data and technical issues, and problems with DfE Sign-in.</p>
+
+      <h3 class="govuk-heading-m">KS4 pupil data issues</h3>
+      <p class="govuk-body">For queries about KS4 pupil data, you can either:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li><a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb/requests/new?ticket_form_id=27044399276050" target="_blank" rel="noopener noreferrer">send us a message</a> (select 'Pupil/student enquiry'), or</li>
+        <li>call us on 0300 131 2762</li>
+      </ul>
+
+      <h3 class="govuk-heading-m">Technical issues</h3>
+      <p class="govuk-body">If you experience a technical problem after signing in, such as an issue with your CSV file, you can either:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li><a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb/requests/new?ticket_form_id=27044399276050" target="_blank" rel="noopener noreferrer">send us a message</a> (select 'Technical issue'), or</li>
+        <li>call us on 0300 131 2762</li>
+      </ul>
+
+      <h3 class="govuk-heading-m">DfE Sign-in issues</h3>
+      <p class="govuk-body">If you have problems creating a DfE Sign-in account or have forgotten your sign-in details, <a class="govuk-link" href="https://help.signin.education.gov.uk/contact-us" target="_blank" rel="noopener noreferrer">use the DfE Sign-in contact form</a>.</p>
     </div>
   </div>
 {% endblock %}

@@ -4,17 +4,145 @@
 {% set currentPage = "guidance" %}
 
 {% block beforeContent %}
-  {{ govukBackLink({
-    text: "Back to KS4 June guidance",
-    href: "/guidance-restructure-V1/ks4-june"
-  }) }}
+  <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        </ol>
+        </nav> 
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
 {% endblock %}
 
 {% block content %}
-  <div class="govuk-grid-row">
-    <div class="govuk-grid-column-two-thirds">
+  <div >
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
       <h1 class="govuk-heading-xl">Communications library</h1>
-      <p class="govuk-body">Placeholder content for emails and other communications about the KS4 June checking exercise. Replace this text with the final guidance and links.</p>
+      <p class="govuk-body">Emails we have sent to schools about the key stage 4 checking exercise in June.</p>
+
+      <h2 class="govuk-heading-m">First email</h2>
+      <p class="govuk-body">Sent on 18 May 2026.</p>
+      <p class="govuk-body">Dear Headteacher/Principal,</p>
+      <p class="govuk-body govuk-!-text-align-centre"><strong>2026 Key Stage 4 (KS4) June Checking Exercise</strong></p>
+      <p class="govuk-body">The 2026 KS4 June Checking Exercise will open on <strong>Monday 15 June 2026</strong> and will close at <strong>5:00pm on Friday 26 June 2026</strong>. This will be the only opportunity for all school types to check that we have attributed the correct KS4 pupils to your school or college for the purposes of calculating provisional performance measures.</p>
+      <p class="govuk-body">You will be able to access the 2026 KS4 June checking exercise here: <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">KS4 Checking Exercise Portal</a>.</p>
+
+      <h3 class="govuk-heading-s">Supporting Information</h3>
+      <p class="govuk-body">We are making the <a class="govuk-link" href="/guidance-restructure-V1/ks4-june">2026 KS4 June Checking Exercise Guidance</a> available now to help you prepare in advance of the checking exercise opening.</p>
+      <p class="govuk-body">In addition to this guidance, for greater transparency on the decision-making process, we have produced the <a class="govuk-link" href="#">2026 KS4 June Pupil Removal Requests: Tips for Schools and Colleges</a> guidance. This document sets out tips and visual examples of the key evidence we require for the pupil removal categories that either had a low acceptance rate in the 2025 KS4 June checking exercise, or where we think further clarification on information and evidence requirements would be helpful.</p>
+      <p class="govuk-body"><strong>We strongly recommend that you read these documents before requesting any pupil amendments during the 2026 KS4 June checking exercise.</strong></p>
+      <p class="govuk-body">To further assist schools and colleges with their participation in the 2026 June checking exercise, we shared the <a class="govuk-link" href="#">2025 KS4 June Checking Exercise Requests Summary</a> in April. This summarises the requests submitted during the 2025 KS4 June Checking Exercise, alongside common reasons why some amendment requests could not be accepted.</p>
+
+      <h3 class="govuk-heading-s">Changes Since 2025</h3>
+      <p class="govuk-body">There have been some changes to what schools and colleges are able to do during the 2026 KS4 June checking exercise. A full explanation of these changes can be found on page 5 of the <a class="govuk-link" href="/guidance-restructure-V1/ks4-june">2026 KS4 June Checking Exercise Guidance</a>.</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>you can now request to 'add' a pupil in the <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">KS4 Checking Exercise Portal</a> rather than via an online form</li>
+        <li>there have been some improvements to the 'Merge pupils' amendment category</li>
+        <li>circumstances surrounding the 'Child missing education' pupil removal category have been updated to reflect current legislation</li>
+        <li>we have enhanced the available 'add-back' removal options</li>
+        <li>the process for submitting your school's 'full return summary' has been improved. There are now additional prompts and clearer wording within the <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">KS4 Checking Exercise Portal</a> to provide further clarity on when and how a 'full return summary' should be submitted, if applicable. Please refer to the 'How to' guide or video walkthroughs for step-by-step instructions, which will be made available in early June on the <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a></li>
+        <li>CSV files are now ordered alphabetically by surname</li>
+      </ul>
+
+      <h3 class="govuk-heading-s">CYPMD Portal</h3>
+      <p class="govuk-body">The <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">KS4 Checking Exercise Portal</a> will be accessed using a DfE Sign-in account. This is the same secure sign-in system used by many DfE services. Details on how to create an account can be found here: <a class="govuk-link" href="https://services.signin.education.gov.uk/" target="_blank" rel="noopener noreferrer">DfE Sign-in</a>.</p>
+      <p class="govuk-body">If you have any difficulties creating a DfE Sign-in account or have forgotten your login details, please go to this contact form: <a class="govuk-link" href="https://help.signin.education.gov.uk/contact-us" target="_blank" rel="noopener noreferrer">DfE Sign-in</a>. The CYPMD Helpline cannot assist users with DfE Sign-in account creation or login queries.</p>
+
+      <h3 class="govuk-heading-s">CYPMD Help Centre</h3>
+      <p class="govuk-body">The <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a> is the main source of information for the CYPMD service. The <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a> will be updated on a regular basis to provide important information for schools and colleges regarding the 2026 checking exercises and data shares.</p>
+      <p class="govuk-body">In advance of each checking exercise or data share opening, the <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a> will have all the guidance your school or college will need to check your data. You should read all associated guidance that we provide in full <strong>before</strong> you check your school or college data and request any amendments.</p>
+      <p class="govuk-body">We are asking you to check the <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a> regularly for updates and save this link to your favourites for future ease of access.</p>
+
+      <h3 class="govuk-heading-s">How You Can Help</h3>
+      <p class="govuk-body">To improve your experience of the CYPMD service, you should consider the following advice:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>if you have not already done so, or if additional people within your school or college would like to receive future communications, you or they can sign up to receive CYPMD communications by <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb/requests/new?ticket_form_id=27044399276050" target="_blank" rel="noopener noreferrer">sending a message</a> to the <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a> and selecting 'option 1'</li>
+        <li>further information about the 2026 checking exercises and data shares will be sent to all school and college headteachers and principals, so your <strong>headteacher/principal contact details must be correct</strong> on <a class="govuk-link" href="https://get-information-schools.service.gov.uk/" target="_blank" rel="noopener noreferrer">Get information about schools</a> (GIAS)</li>
+      </ul>
+      <p class="govuk-body">In the meantime, if you have any queries, please visit the <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a>.</p>
+      <p class="govuk-body">Yours faithfully,</p>
+      <p class="govuk-body govuk-!-margin-top-6">Department for Education</p>
+<hr class="govuk-section-break govuk-section-break--m govuk-section-break--visible govuk-!-margin-top-9 govuk-!-margin-bottom-9">
+      <h2 class="govuk-heading-m">Second email</h2>
+      <p class="govuk-body">Sent on 15 June 2026.</p>
+      <p class="govuk-body">Dear Headteacher/Principal,</p>
+      <p class="govuk-body govuk-!-text-align-centre"><strong>2026 Key Stage 4 (KS4) June Checking Exercise</strong></p>
+      <p class="govuk-body">The 2026 KS4 June Checking Exercise is now <strong>open and will close at 5:00pm on Friday 26 June 2026</strong>.</p>
+      <p class="govuk-body">This will be the only opportunity for all school types to check that we have attributed the correct KS4 pupils to your school or college for the purposes of calculating provisional performance measures.</p>
+      <p class="govuk-body">You can access the checking exercise here: <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">KS4 Checking Exercise Portal</a>.</p>
+      <p class="govuk-body">Your school or college should take the following action by 5:00pm on Friday 26 June 2026:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>
+          <strong>familiarise yourself with the following documents:</strong>
+          <ul class="govuk-list govuk-list--bullet">
+            <li><a class="govuk-link" href="/guidance-restructure-V1/ks4-june">2026 KS4 June Checking Exercise Guidance</a></li>
+            <li><a class="govuk-link" href="#">2026 KS4 June Pupil Removal Requests: Tips for Schools and Colleges</a></li>
+            <li><a class="govuk-link" href="#">2026 KS4 June Checking Exercise 'How to' Guidance</a></li>
+            <li><a class="govuk-link" href="#">2026 KS4 June Video Walkthroughs</a></li>
+          </ul>
+          <p class="govuk-body">This will ensure that you fully understand the steps required to check your school or college's data and, if necessary, request pupil amendments. Page 6 of the <a class="govuk-link" href="/guidance-restructure-V1/ks4-june">2026 KS4 June Checking Exercise Guidance</a> provides step-by-step instructions about the action your school needs to take.</p>
+        </li>
+        <li>
+          <strong>download your school or college's pupil CSV files and check that we have listed the correct pupils at the end of KS4</strong>
+          <p class="govuk-body">You can refer to the <a class="govuk-link" href="#">2026 KS4 June CSV Guidance</a> to help you interpret your school or college data. If you think your pupil list is incorrect, please raise the relevant pupil amendments to request to add, include or remove a pupil in the <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">KS4 Checking Exercise Portal</a>.</p>
+        </li>
+        <li><strong>sign out of the CYPMD portal if your school or college does not need to request any pupil amendments</strong></li>
+        <li>
+          <strong>if you do need to request amendments to your school's or college's pupil data, you will need to complete all individual pupil amendments</strong>
+          <p class="govuk-body">Please ensure that you provide the mandatory information and evidence as detailed in the <a class="govuk-link" href="/guidance-restructure-V1/ks4-june">2026 KS4 June Checking Exercise Guidance</a>.</p>
+        </li>
+        <li><strong>submit your school or college's 'full return summary'</strong></li>
+        <li><strong>keep a copy of the 'full return summary' confirmation email</strong></li>
+      </ul>
+
+      <h3 class="govuk-heading-s">Changes since 2025</h3>
+      <p class="govuk-body">There have been some changes made to what schools and colleges are able to do during the 2026 KS4 June checking exercise. A full explanation of these improvements can be found in the <a class="govuk-link" href="/guidance-restructure-V1/ks4-june">2026 KS4 June Checking Exercise Guidance</a>.</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>you can now request to 'add' a pupil in the <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">KS4 Checking Exercise Portal</a> rather than via an online form</li>
+        <li>there have been some improvements to the 'Merge pupils' amendment category</li>
+        <li>circumstances surrounding the 'Child missing education' pupil removal category have been updated to reflect current legislation</li>
+        <li>we have enhanced the available 'add-back' removal options</li>
+        <li>the process for submitting your school's 'full return summary' has been improved. Please refer to the <a class="govuk-link" href="#">2026 KS4 June Checking Exercise 'How to' Guidance</a> or <a class="govuk-link" href="#">2026 KS4 June Video Walkthroughs</a> for step-by-step instructions</li>
+        <li>CSV files are now ordered alphabetically by surname</li>
+      </ul>
+
+      <h3 class="govuk-heading-s">CYPMD Portal</h3>
+      <p class="govuk-body">The <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">KS4 Checking Exercise Portal</a> will be accessed using a DfE Sign-in account. This is the same secure sign-in system used by many DfE services. Details on how to create an account can be found here: <a class="govuk-link" href="https://services.signin.education.gov.uk/" target="_blank" rel="noopener noreferrer">DfE Sign-in</a>.</p>
+      <p class="govuk-body">If you encounter any difficulties creating a DfE Sign-in account or have forgotten your login details, please go to this contact form: <a class="govuk-link" href="https://help.signin.education.gov.uk/contact-us" target="_blank" rel="noopener noreferrer">DfE Sign-in</a>. The CYPMD Helpline cannot assist users with DfE Sign-in account creation or login queries.</p>
+
+      <h3 class="govuk-heading-s">CYPMD Help Centre</h3>
+      <p class="govuk-body">The <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a> is the main source of information for the CYPMD service. The <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a> will be updated on a regular basis to provide important information for schools and colleges regarding the 2026 checking exercises and data shares.</p>
+      <p class="govuk-body">We are asking you to check the <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a> regularly for updates and save this link to your favourites for future ease of access.</p>
+
+      <h3 class="govuk-heading-s">CYPMD Communications</h3>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>if you have not already done so, or if additional people within your school or college would like to receive future communications, <strong>you/they can sign up</strong> to receive CYPMD communications by <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb/requests/new?ticket_form_id=27044399276050" target="_blank" rel="noopener noreferrer">sending a message</a> to the <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a> and selecting 'option 1'</li>
+        <li>further information about the 2026 checking exercises and data shares will be sent to all school and college headteachers and principals, so your <strong>headteacher/principal contact details must be correct</strong> on <a class="govuk-link" href="https://get-information-schools.service.gov.uk/" target="_blank" rel="noopener noreferrer">Get information about schools</a> (GIAS)</li>
+      </ul>
+
+      <h3 class="govuk-heading-s">Future Improvements</h3>
+      <p class="govuk-body">We are carrying out user research on the redevelopment of the CYPMD service. If you or a colleague would like to participate, you can sign up here: <a class="govuk-link" href="#">CYPMD - Participation Form</a>.</p>
+
+      <h3 class="govuk-heading-s">Further Enquiries</h3>
+      <p class="govuk-body">If you have any queries, please visit the <a class="govuk-link" href="https://check-your-performance-measures-data.education.gov.uk/hc/en-gb" target="_blank" rel="noopener noreferrer">CYPMD Help Centre</a>.</p>
+      <p class="govuk-body">Yours faithfully,</p>
+      <p class="govuk-body govuk-!-margin-top-6">Department for Education</p>
     </div>
   </div>
 {% endblock %}
