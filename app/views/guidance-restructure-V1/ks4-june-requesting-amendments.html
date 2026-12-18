@@ -1,0 +1,95 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Requesting amendments" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+    <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        </ol>
+        </nav> 
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+  <div id="filterable">
+    <p class="govuk-caption-l cpb-subtitle">Key stage 4 June checking exercise guidance</p>
+    <h1 class="govuk-heading-xl cpb-page-h1 govuk-!-margin-bottom-4">How to make amendments to your data</h1>
+    <p class="govuk-body">A collection of guides explaining how to make amendments to your data, including the evidence and information you need to provide.</p>
+    <div class="cypmd-search-container govuk-!-margin-top-5">
+        <form class="cypmd-search" role="search" method="get" action="#cypmd-guidance-sections">
+          <div class="govuk-form-group govuk-!-margin-bottom-0">
+            <label class="govuk-label govuk-label--s" for="guidance-search">Search</label>
+            <div class="cypmd-search__row">
+              <input class="govuk-input cypmd-search__input" id="guidance-search" name="q" type="search">
+              <button class="govuk-button cypmd-search__button" data-module="govuk-button" type="submit">Search</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div id="cypmd-guidance-sections" class="govuk-!-padding-top-6">
+          <div class="govuk-grid-row govuk-!-margin-top-5">
+            <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="adding-unlisted-pupil">
+              <div class="dfe-card cypmd-guidance-card">
+                <div class="dfe-card-container">
+                  <h2 id="adding-unlisted-pupil" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-adding-unlisted-pupil">Adding an unlisted pupil</a></h2>
+                  <p class="govuk-body">How to add a pupil that is not in your data</p>
+                </div>
+              </div>
+            </section>
+            <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="including-a-pupil">
+              <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+                <div class="dfe-card-container">
+                  <h2 id="including-a-pupil" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-including-pupil">Including a pupil</a></h2>
+                  <p class="govuk-body">How to include a pupil listed in your 'not included' data</p>
+                </div>
+              </div>
+            </section>
+            <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="merging-pupil-records">
+              <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+                <div class="dfe-card-container">
+                  <h2 id="merging-pupil-records" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-merging-pupil-records">Merging pupil records</a></h2>
+                  <p class="govuk-body">How to combine pupil records that are duplicated</p>
+                </div>
+              </div>
+            </section>
+            <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="removing-a-pupil">
+              <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+                <div class="dfe-card-container">
+                  <h2 id="removing-a-pupil" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a></h2>
+                  <p class="govuk-body">How to add, include, merge and remove pupils</p>
+                </div>
+              </div>
+            </section>
+            <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="countries-list">
+              <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+                <div class="dfe-card-container">
+                  <h2 id="countries-list" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-countries-list">Countries list</a></h2>
+                  <p class="govuk-body">A list of countries with English as an official language.</p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+      </div>
+  </div>
+{% endblock %}

@@ -1,0 +1,65 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Merging pupil records" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+  <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        </ol>
+        </nav> 
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+  <div>
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Merging pupil records</h1>
+      <p class="govuk-body">How to combine multiple records of a pupil into a single pupil record if the same pupil appears more than once in your performance data.</p>
+
+      <h2 class="govuk-heading-m">Check your CSV files first</h2>
+      <p class="govuk-body">Check your CSV files for duplicate entries before you submit a request to merge records.</p>
+
+      <h2 class="govuk-heading-m">Who you can merge</h2>
+      <p class="govuk-body">You can request to merge any duplicate pupil records, whether they appear in your non-included or included CSV files.</p>
+
+      <h2 class="govuk-heading-m">When to request a merge</h2>
+      <p class="govuk-body">You should raise a request to merge pupil records when you notice we've listed duplicate pupil records by mistake.</p>
+      <p class="govuk-body">For example, when names or dates of birth are different, you can ask to merge them into one record.</p>
+
+      <h2 class="govuk-heading-m">Evidence you must provide</h2>
+      <p class="govuk-body">You must provide the following information and evidence:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>CYPMD ID of the pupil record that should be deleted or merged into the other record</li>
+        <li>details explaining why the pupil records should be merged</li>
+      </ul>
+      <p class="govuk-body">You can find the CYPMD ID of a pupil record in the pupil CSV file.</p>
+      <p class="govuk-body">Your request will be rejected if you do not provide these.</p>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a merge request.</p>
+    </div>
+  </div>
+{% endblock %}

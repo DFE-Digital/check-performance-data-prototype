@@ -1,0 +1,80 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Adding an unlisted pupil" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+ <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        </ol>
+        </nav> 
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Adding an unlisted pupil</h1>
+      <p class="govuk-body">How to request to add a pupil who does not appear in your data.</p>
+
+      <h2 class="govuk-heading-m">Check your CSV files first</h2>
+      <p class="govuk-body">Check your school's pupil CSV files to make sure the pupil is not already listed before you make any request.</p>
+      <p class="govuk-body">Only request to add a pupil if they:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>are at the end of KS4 (year 11)</li>
+        <li>sat exams this year</li>
+        <li>are a pupil you want your school to be accountable for in this year's published performance measures</li>
+      </ul>
+      <p class="govuk-body">Do not request to add a pupil who does not meet these criteria.</p>
+
+      <h2 class="govuk-heading-m">Information you must provide</h2>
+      <p class="govuk-body">It is important you provide enough information about the pupil. If you do not, we cannot add them to your school.</p>
+      <p class="govuk-body">You must provide:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>first name</li>
+        <li>last name</li>
+        <li>date of birth</li>
+        <li>sex</li>
+        <li>unique pupil number (UPN)</li>
+        <li>admission date</li>
+        <li>special educational needs (SEN) status</li>
+        <li>year group</li>
+        <li>an explanation of why the pupil should be included in your school's performance measures data</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Optional information you can provide</h2>
+      <p class="govuk-body">If you have it, it can be useful to share the following information:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>education history before arriving in England</li>
+        <li>education history since arriving - names and dates of schools</li>
+        <li>immigration or resettlement documents - for example, Afghan Citizens Resettlement Scheme</li>
+        <li>any other supporting information</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit an addition request.</p>
+    </div>
+  </div>
+{% endblock %}

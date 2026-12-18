@@ -1,0 +1,92 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "CYPMD help and support" %}
+{% set currentPage = "pupils" %}
+
+{% block beforeContent %}
+<div class="govuk-phase-banner govuk-width-container">
+    <p class="govuk-phase-banner__content">
+        <strong class="govuk-tag govuk-phase-banner__content__tag">BETA</strong>
+        <span class="govuk-phase-banner__text">This is a new service - your <a href="feedback">feedback</a> will help us improve it.</span>
+    </p>
+    </div>
+
+ {{ govukBackLink({
+  text: "Back",
+  href: "javascript:window.history.back()"
+}) }} 
+{% endblock %}
+
+{% block content %}
+
+
+<!-- Style to make the locked radios visually identical to a normal radio, but not interactive -->
+<style>
+  /* Visually identical to a normal radio, but not interactive */
+  .govuk-radios__item--locked {
+    pointer-events: none;
+  }
+</style>
+
+<form method="post" action="" novalidate="" id="whatToChangeForm">
+  <input name="__RequestVerificationToken" type="hidden" value="">
+    <fieldset class="govuk-fieldset" aria-describedby="SelectedWhatToChange-hint"><legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+           <h1 class="govuk-fieldset__heading">Why are you asking to remove Billy B from the performance data?</h1></legend>
+          <div id="SelectedWhatToChange-hint" class="govuk-hint">
+              Select one option
+          </div>
+          
+          <div class="govuk-radios" data-module="govuk-radios" data-govuk-radios-init="">
+            <div class="govuk-radios__item">
+              <input class="govuk-radios__input" id="SelectedWhatToChange" name="SelectedWhatToChange" type="radio" value="Pupilnotonjunelist" tabindex="-1" aria-disabled="true">
+              <label for="SelectedWhatToChange" class="govuk-label govuk-radios__label">Pupil not on June list</label>
+            </div>
+
+        </div>
+
+        <button type="submit" class="govuk-button govuk-!-margin-top-5" data-module="govuk-button" data-govuk-button-init="">Continue</button>
+
+      </fieldset>
+    </div>
+</form>
+
+<script>
+(function () {
+var form = document.getElementById('whatToChangeForm');
+
+var pageMap = {
+  Pupilnotonjunelist: 'remove-provide-evidence-not-on-june-list.html', 
+
+
+};
+
+// Belt-and-braces: even if pointer-events CSS is overridden or the
+// input is reached via keyboard, block it from becoming checked.
+var lockedInputs = form.querySelectorAll('.govuk-radios__item--locked .govuk-radios__input');
+lockedInputs.forEach(function (input) {
+  input.addEventListener('click', function (e) {
+    e.preventDefault();
+  });
+  input.addEventListener('keydown', function (e) {
+    e.preventDefault();
+  });
+});
+
+form.addEventListener('submit', function (e) {
+  var selected = form.querySelector('input[name="SelectedWhatToChange"]:checked');
+
+  if (!selected) {
+    return;
+  }
+
+  var target = pageMap[selected.value];
+
+  if (target) {
+    e.preventDefault();
+    window.location.href = target;
+  }
+});
+})();
+</script>
+
+{% endblock %}

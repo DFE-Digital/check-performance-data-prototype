@@ -1,0 +1,172 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Removing a pupil" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+ <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        </ol>
+        </nav> 
+      </div>
+  </div>
+  <!-- Breadcrumb nav --> 
+{% endblock %}
+
+{% block content %}
+  <div id="filterable">
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-full">
+        <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+        <h1 class="govuk-heading-xl">Requesting to remove a pupil from your data</h1>
+        <p id="cypmd-guidance-intro" class="govuk-body">A collection of guides explaining the categories under which you can make requests for removal of pupils from your performance measures data, and the evidence you need to provide.</p>
+      </div>
+    </div>
+    <div class="cypmd-search-container govuk-!-margin-top-5">
+        <form class="cypmd-search" role="search" method="get" action="#cypmd-guidance-sections">
+          <div class="govuk-form-group govuk-!-margin-bottom-0">
+            <label class="govuk-label govuk-label--s" for="search">Search</label>
+            <div class="cypmd-search__row">
+              <input class="govuk-input cypmd-search__input" id="search" name="q" type="search">
+              <button class="govuk-button cypmd-search__button" data-module="govuk-button" type="submit">Search</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    <div id="cypmd-guidance-sections" class="govuk-!-padding-top-6">
+          <div class="govuk-grid-row govuk-!-margin-top-5">
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="how-removal-requests-work">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="how-removal-requests-work" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-removal-requests-work">How removal requests work</a></h2>
+            <p class="govuk-body">Evidence tips, how we make decisions and when requests are rejected</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="admitted-after-permanent-exclusion">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="admitted-after-permanent-exclusion" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-admitted-after-permanent-exclusion">Admitted after permanent exclusion</a></h2>
+            <p class="govuk-body">Pupils permanently excluded from another state-funded school</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="admitted-from-abroad">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="admitted-from-abroad" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-admitted-from-abroad">Admitted from abroad</a></h2>
+            <p class="govuk-body">For pupils who do not have English as a first language</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="child-missing-education">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="child-missing-education" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-child-missing-education">Child missing education</a></h2>
+            <p class="govuk-body">School age children not registered at a school or setting outside education</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="child-has-died">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="child-has-died" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-child-has-died">Child has died</a></h2>
+            <p class="govuk-body">For pupils who have passed away</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="changing-year-groups">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="changing-year-groups" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-changing-year-groups">Changing year groups</a></h2>
+            <p class="govuk-body">Year changes, pupils added back and pupil mobility</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="dual-registered-or-moved-school">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="dual-registered-or-moved-school" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-dual-registered-or-moved-school">Dual registered or moved school</a></h2>
+            <p class="govuk-body">For pupils registered at more than one setting for some or all of their education</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="elective-home-education">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="elective-home-education" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-elective-home-education">Elective home education</a></h2>
+            <p class="govuk-body">For pupils who left your school for elective home education before the Spring census</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="not-on-roll-in-january">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="not-on-roll-in-january" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-not-on-roll-in-january">Not on roll in January</a></h2>
+            <p class="govuk-body">For pupils not on roll at your school at the time of the January census</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="permanently-excluded">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="permanently-excluded" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-permanently-excluded">Permanently excluded</a></h2>
+            <p class="govuk-body">For pupils permanently excluded before the Spring census</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="permanently-left-england">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="permanently-left-england" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-permanently-left-england">Permanently left England</a></h2>
+            <p class="govuk-body">Pupils who permanently left England and were removed from your school roll before the exam period</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="social-care-police-prison">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="social-care-police-prison" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-social-care-police-prison">Social care, police or prison involvement</a></h2>
+            <p class="govuk-body">For pupils involved in social care support, a police situation or who have been detained</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="terminal-or-critical-illness">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="terminal-or-critical-illness" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-terminal-or-critical-illness">Terminal or critical illness</a></h2>
+            <p class="govuk-body">Pupils with a terminal illness or an illness that seriously affects their ability to access education or sit exams</p>
+          </div>
+        </div>
+      </section>
+      <section class="govuk-grid-column-one-third cypmd-guidance-section" aria-labelledby="add-backs">
+        <div class="dfe-card cypmd-guidance-card govuk-!-margin-bottom-8">
+          <div class="dfe-card-container">
+            <h2 id="add-backs" class="govuk-heading-m"><a class="dfe-card-link--header" href="/guidance-restructure-V1/ks4-june-add-backs">Add backs</a></h2>
+            <p class="govuk-body">For pupils who have been removed in previous years and added back this year</p>
+          </div>
+        </div>
+      </section>
+    </div>
+    </div>
+  </div>
+{% endblock %}

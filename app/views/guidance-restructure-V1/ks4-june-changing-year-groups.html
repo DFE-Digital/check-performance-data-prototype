@@ -1,0 +1,95 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Change a pupil's year group" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+   <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a>
+          </li>
+        </ol>
+        </nav>  
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Change a pupil's year group</h1>
+      <p class="govuk-body">How to change a pupil's year group, the effect this has on your data and how pupil mobility is calculated.</p>
+
+      <p class="govuk-body"><strong>Important</strong></p>
+      <p class="govuk-body">Year 11 is the end of KS4. If you request to change a pupil's year group to anything other than Year 11, they will no longer count as being at the end of KS4.</p>
+      <p class="govuk-body">This means they will be left out of your school's 2025 to 2026 performance measures.</p>
+      <p class="govuk-body">If you record a pupil aged 15 or over as being in Year 10, they will not count as being at the end of KS4 for your school's 2025 to 2026 performance measures.</p>
+      <p class="govuk-body">However, they will be reported against your school's results the following year under the 'add-back' rule.</p>
+      <p class="govuk-body">If you request to change a pupil from Year 11 to Year 12 or above, we will check the records where they were previously counted as being at the end of KS4. This is because pupils cannot skip Year 11.</p>
+
+      <h2 class="govuk-heading-m">Evidence you must provide</h2>
+      <p class="govuk-body">If the year group changes to below Year 11, you must provide the following information and evidence, or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>the year group the pupil should be moved to</li>
+        <li>an explanation of why the year group needs to be changed</li>
+      </ul>
+      <p class="govuk-body">If the year group changes to above Year 11, you must provide the following information and evidence, or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>the year group the pupil should be moved to</li>
+        <li>the DfE establishment number of the school where the pupil was last recorded at the end of KS4</li>
+        <li>any other evidence to support your request</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Added back pupils</h2>
+      <p class="govuk-body">If your school asked to change a pupil from Year 11 to Year 10 during last year's KS4 June checking exercise, we have added that pupil back this year.</p>
+      <p class="govuk-body">This means the pupil will be included in your 2025 to 2026 performance measures, even if they are no longer on your roll.</p>
+      <p class="govuk-body">If you asked to remove a pupil for any other reason in the 2025 June checking exercise and this was approved, that pupil will not be added back this year.</p>
+
+      <h2 class="govuk-heading-m">Removing a pupil who has been added back into your data</h2>
+      <p class="govuk-body">You can request to <a class="govuk-link" href="/guidance-restructure-V1/ks4-june-add-backs">remove an added back pupil</a> if they have:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>been admitted from abroad with English not first language</li>
+        <li>permanently left England</li>
+        <li>died</li>
+      </ul>
+      <p class="govuk-body">If you ask to record a pupil aged 15 or over as Year 10 in this checking exercise, they will be counted in your performance measures next year.</p>
+
+      <h2 class="govuk-heading-m">How pupil mobility is calculated</h2>
+      <p class="govuk-body">Pupil mobility is only calculated for state-funded schools.</p>
+      <h3 class="govuk-heading-s">Pupil mobility definitions</h3>
+      <p class="govuk-body">A mobile pupil is a child who joined the school after the start of Year 10.</p>
+      <p class="govuk-body">A non-mobile pupil is a child who was at the school for all of Year 10 and Year 11.</p>
+
+      <h3 class="govuk-heading-s">Admission dates</h3>
+      <p class="govuk-body">You cannot change admission dates during the checking exercise.</p>
+      <p class="govuk-body">If a school has a high percentage of mobile pupils with an earlier admission date provided in a previous census, we use that earlier date instead.</p>
+      <p class="govuk-body">This means those pupils will no longer be counted as mobile.</p>
+      <p class="govuk-body">If there is no earlier admission date on record, the pupils will still be counted as mobile when the school's mobility figures are calculated later in the year.</p>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a removal request.</p>
+    </div>
+  </div>
+{% endblock %}

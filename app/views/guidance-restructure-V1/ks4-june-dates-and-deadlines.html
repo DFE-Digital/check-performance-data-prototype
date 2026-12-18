@@ -1,0 +1,63 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Dates and deadlines" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+  <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        </ol>
+        </nav> 
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+
+  <div>
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Dates and deadlines</h1>
+      <p class="govuk-body">Important dates and deadlines for the June key stage 4 checking exercises.</p>
+      <h2 class="govuk-heading-m">Opening and closing dates</h2>
+      <table class="govuk-table">
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th class="govuk-table__header" scope="col">Date</th>
+            <th class="govuk-table__header" scope="col">Activity</th>
+          </tr>
+        </thead>
+        <tbody class="govuk-table__body">
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell">15 June 2026</td>
+            <td class="govuk-table__cell">Checking exercise opens</td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell">26 June 2026</td>
+            <td class="govuk-table__cell">Checking exercise closes at 5pm</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="govuk-body">You must submit all requests and supporting evidence by 5pm on 26 June.</p>
+      <p class="govuk-body">Approved amendment requests will be made in time for <a class="govuk-link" href="/ks4-autumn/guidance">the autumn checking exercise</a>.</p>
+      <p class="govuk-body">The autumn checking exercise opens in October.</p>
+    </div>
+  </div>
+{% endblock %}

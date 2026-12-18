@@ -1,0 +1,59 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Including a pupil" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+ <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        </ol>
+        </nav> 
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Including a pupil</h1>
+      <p class="govuk-body">How to request that a pupil in your 'non-included' file is included in your data.</p>
+
+      <h2 class="govuk-heading-m">Check your non-included CSV file</h2>
+      <p class="govuk-body">Download and check your school's pupil non-included CSV file.</p>
+      <p class="govuk-body">Do not submit a request if you have not checked the file first.</p>
+
+      <h2 class="govuk-heading-m">Evidence is optional</h2>
+      <p class="govuk-body">You do not have to provide evidence or additional information.</p>
+      <p class="govuk-body">You can add optional information or evidence to support your request if you want.</p>
+
+      <h2 class="govuk-heading-m">Exceptions</h2>
+      <p class="govuk-body">You cannot ask to include a pupil whose year group has been changed to year 12.</p>
+      <p class="govuk-body">This is because a pupil cannot appear twice in published performance measures data.</p>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You must submit an inclusion request if you find a pupil who should be included in your performance measures data.</p>
+      <p class="govuk-body">You will need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to do this.</p>
+    </div>
+  </div>
+{% endblock %}

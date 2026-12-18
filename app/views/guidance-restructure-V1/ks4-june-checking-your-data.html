@@ -1,0 +1,77 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Checking your data" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+  <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        </ol>
+        </nav> 
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+  <div>
+    <div class="govuk-grid-column-two-one">
+       <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Checking your data</h1>
+
+      <h2 class="govuk-heading-m">What data to check</h2>
+      <p class="govuk-body">The June checking exercise is the only opportunity to check that we have assigned the correct KS4 pupils for 2025 to 2026 provisional performance measures.</p>
+      <p class="govuk-body">All school types should take part.</p>
+      <p class="govuk-body">There will be a separate KS4 Autumn checking exercise in October. <br/>This will run for 2 weeks and you can only request to:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>remove a pupil who was not on your June checking exercise list</li>
+        <li>merge 2 duplicate pupil records</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Request all amendments in June</h2>
+      <p class="govuk-body">You must request all other amendments during the June exercise.</p>
+      <p class="govuk-body">You will not be able to request any other amendments in the Autumn exercise.</p>
+      <p class="govuk-body">You cannot ask to remove a pupil in the Autumn exercise if you have already asked for their removal in the June exercise.</p>
+
+      <h2 class="govuk-heading-m">How to check your data</h2>
+      <p class="govuk-body">You can check your data using the <a class="govuk-link" href="https://check-performance-data.education.gov.uk/">check your performance measures data service</a> from <strong>Monday 15 June to 5pm on Friday 26 June 2026</strong>.</p>
+      <p class="govuk-body">This is the only chance for you to check that we have assigned the right KS4 pupils to your school to calculate the provisional performance measures.</p>
+      <p class="govuk-body">We recommend you sign in to the service and check your data as soon as you can, in case you need any additional support.</p>
+
+      <h3 class="govuk-heading-s">Steps to take</h3>
+      <p class="govuk-body">If there is no data for your school, you will not see files to download.</p>
+      <p class="govuk-body">Follow these steps to review your data:</p>
+      <ol class="govuk-list govuk-list--number">
+        <li>Familiarise yourself with this guidance, including <a class="govuk-link" href="https://check-performance-data.education.gov.uk/guidance/ks4-june-2026-guidance#evidence-required-for-removing-a-pupil">what evidence you need to provide when requesting to remove a pupil</a>.</li>
+        <li><a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/">Sign in to check your performance measures data</a> and download your school's CSV file(s), then check we have listed the correct pupils at the end of KS4.</li>
+        <li>Request any changes to incorrect data, such as adding, including or removing a pupil. This is important to ensure the accuracy of the data we publish in October 2026 and revised data published in early 2027.</li>
+      </ol>
+      <p class="govuk-body">More than one user from your school can request amendments and edit them during the two week checking window.</p>
+
+      <h2 class="govuk-heading-m">Your CSV files</h2>
+      <p class="govuk-body">You may see up to 2 CSV files:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li><strong>Pupils included</strong> in the calculation of your school's performance measure</li>
+        <li><strong>Pupils non-included</strong>, for example pupils who joined your roll after the Spring census day (15 January 2026), or 15-year-olds not in year 11</li>
+      </ul>
+      <p class="govuk-body">If you have no pupils in the non-included group, you will only see the pupils included file.</p>
+      <p class="govuk-body">If there is no data for your school, you will not see files to download.</p>
+    </div>
+  </div>
+{% endblock %}

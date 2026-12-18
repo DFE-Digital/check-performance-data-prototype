@@ -1,0 +1,77 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Child missing education" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+   <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a>
+          </li>
+        </ol>
+        </nav>  
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Child missing education</h1>
+      <p class="govuk-body">A child missing education is a child of compulsory school age who is not registered at a school and is not receiving suitable education otherwise than at a school.</p>
+      <p class="govuk-body">A child reaches compulsory school age on or after their fifth birthday.</p>
+      <p class="govuk-body">If they turn 5 between:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>1 January and 31 March, they reach school age on 31 March</li>
+        <li>1 April and 31 August, they reach school age on 31 August</li>
+        <li>1 September and 31 December, they reach school age on 31 December</li>
+      </ul>
+      <p class="govuk-body">A child continues to be of compulsory school age until the last Friday of June in the school year they turn 16.</p>
+
+      <div class="govuk-inset-text">
+        <p><strong>Important:</strong> if a pupil is registered at a school but is often or severely absent, they are not classed as a child missing education. This is non-attendance and is not a reason for removal.</p>
+        <p>A pupil's name can only be deleted for a reason set out in <a class="govuk-link" href="https://www.legislation.gov.uk/uksi/2024/208/made" target="_blank">Regulation 9 of the School Attendance (Pupil Registration) (England) Regulations 2024</a>.</p>
+        <p>Deleting a pupil's name for any other reason is unlawful. There are no set timescales, as each case is different.</p>
+      </div>
+
+      <p class="govuk-body">You can request to remove a pupil from your school's performance measures if they:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li><strong>did not return after a leave of absence</strong>, and the school and local authority have checked but cannot find them, or agree they are unlikely to return, and the pupil was removed from the school roll under Ground H of the school attendance regulations after the 2026 Spring census</li>
+        <li><strong>has been continually absent for 20 school days</strong>, and the school and local authority have checked but cannot find them, or agree they are unlikely to return, and the pupil was removed from the school roll under Ground I of the school attendance regulations</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Evidence you must provide</h2>
+      <p class="govuk-body">You must provide all the following information and evidence, or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>the date the pupil was removed from your school roll</li>
+        <li>evidence from the school and local authority showing they worked together to try to find the pupil and confirm their circumstances, including the date the local authority was told, as outlined in the <a class="govuk-link" href="https://www.gov.uk/government/publications/children-missing-education/children-missing-education-statutory-guidance-for-local-authorities-and-schools" target="_blank">children missing education guidance for schools and local authorities</a></li>
+        <li>this could include a completed joint school and local authority CME checklist</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a removal request.</p>
+    </div>
+  </div>
+{% endblock %}

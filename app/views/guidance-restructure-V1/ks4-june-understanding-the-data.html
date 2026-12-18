@@ -1,0 +1,89 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Understanding the data" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+ <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        </ol>
+        </nav> 
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+  <div>
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Understanding the KS4 performance measures for the 2025 to 2026 academic year</h1>
+      <p class="govuk-body">The DfE publishes school performance measures every year. These measures help compare how well schools support pupils' attainment and progress.</p>
+
+      <h3 class="govuk-heading-m">What is included</h3>
+      <p class="govuk-body">The 2025 to 2026 KS4 performance measures will cover pupils who completed their KS4 studies in that academic year.</p>
+      <p class="govuk-body">This may include some qualifications achieved in earlier years, such as 2021 to 2025.</p>
+
+      <h3 class="govuk-heading-m">No Progress 8 this year</h3>
+      <p class="govuk-body">Progress 8 will not be included for 2025 to 2026.</p>
+      <p class="govuk-body">This is because there is no Key Stage 2 (KS2) prior attainment data available from COVID-affected years, which is needed to calculate Progress 8. There will be no replacement measure.</p>
+
+      <h3 class="govuk-heading-m">Definitions</h3>
+      <table class="govuk-table">
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th class="govuk-table__header" scope="col">Term</th>
+            <th class="govuk-table__header" scope="col">Definition</th>
+          </tr>
+        </thead>
+        <tbody class="govuk-table__body">
+          <tr class="govuk-table__row">
+            <th class="govuk-table__header" scope="row">School</th>
+            <td class="govuk-table__cell">any organisation eligible to take part in the KS4 June checking exercise</td>
+          </tr>
+          <tr class="govuk-table__row">
+            <th class="govuk-table__header" scope="row">Pupil</th>
+            <td class="govuk-table__cell">includes students in FE colleges with 14 to 16 provision</td>
+          </tr>
+          <tr class="govuk-table__row">
+            <th class="govuk-table__header" scope="row">Exam period</th>
+            <td class="govuk-table__cell">7 May to 23 June 2026</td>
+          </tr>
+          <tr class="govuk-table__row">
+            <th class="govuk-table__header" scope="row">Spring census day</th>
+            <td class="govuk-table__cell">15 January 2026</td>
+          </tr>
+          <tr class="govuk-table__row">
+            <th class="govuk-table__header" scope="row">Checking exercise</th>
+            <td class="govuk-table__cell">the KS4 June checking exercise</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 class="govuk-heading-m">Schools that have closed and reopened</h3>
+      <p class="govuk-body">To make sure the right school is held responsible for each year's performance measures, we assign results to the school as it was at the start of the academic year.</p>
+      <p class="govuk-body">We treat this date as 12 September, to take account of differing start term dates.</p>
+      <p class="govuk-body">If a school closes and reopens with the same 7-digit local authority establishment (LAESTAB) number, we usually treat it as the same school.</p>
+      <p class="govuk-body">If a school closes and reopens with a new establishment number, we treat it as a new school for accountability purposes.</p>
+
+      <h3 class="govuk-heading-m">How measures are calculated</h3>
+      <p class="govuk-body">You can find detailed information about how KS4 performance measures are calculated in the <a class="govuk-link" href="https://www.gov.uk/government/publications/progress-8-school-performance-measure" target="_blank">secondary accountability measures guidance</a>.</p>
+    </div>
+  </div>
+{% endblock %}

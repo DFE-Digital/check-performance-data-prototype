@@ -1,0 +1,21 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Add backs" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+    text: "Back to removal guidance",
+    href: "/guidance-restructure-V1/ks4-june-removing-pupil"
+  }) }}
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Add backs</h1>
+      <p class="govuk-body">Placeholder content for pupils who were removed in previous years and added back this year.</p>
+    </div>
+  </div>
+{% endblock %}

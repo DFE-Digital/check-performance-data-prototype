@@ -1,0 +1,76 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Elective home education" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+  <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a>
+          </li>
+        </ol>
+        </nav>  
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Elective home education</h1>
+      <p class="govuk-body">If a pupil left your school for elective home education before the Spring census day on 15 January 2026, you can ask for them to be removed from your school's performance measures.</p>
+
+      <div class="govuk-inset-text">
+        <p class="govuk-body"><strong>Important:</strong> if the pupil left your school for elective home education after the Spring census day on 15 January 2026, your request will be rejected.</p>
+      </div>
+
+      <h2 class="govuk-heading-m">Evidence you must provide</h2>
+      <p class="govuk-body">You must provide all the following information and evidence, or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>the date the pupil was removed from your school roll</li>
+        <li>a copy of the notification your school sent to the local authority when the pupil was removed</li>
+        <li>if applicable, an explanation of why the pupil was still on roll on the Spring census day on 15 January 2026</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Recommendations for raising a request</h2>
+      <p class="govuk-body">Here are some recommendations when submitting a pupil removal request under this category.</p>
+      <div class="cypmd-do">
+        <h3 class="govuk-heading-s cypmd-do__title"><span class="cypmd-do__icon" aria-hidden="true">✔</span> Do</h3>
+        <p class="govuk-body">Provide information or evidence from the parent or carer that clearly confirms the pupil left school to be home educated before the Spring (January) census day (15 January 2026).</p>
+        <p class="govuk-body">Provide school or college confirmation that the pupil's removal from the roll was reported to the local authority.</p>
+        <p class="govuk-body">Provide correspondence between your school or college and the parent or carer about the pupil's absence. This should confirm that, despite all efforts by the school, the parent or carer did not confirm that the pupil was being educated at home until after the 2026 Spring (January) census day (15 January 2026).</p>
+        <p class="govuk-body">This explains why the pupil was included in the school or college census return.</p>
+      </div>
+      <div class="cypmd-dont govuk-!-margin-top-6">
+        <h3 class="govuk-heading-s cypmd-dont__title"><span class="cypmd-dont__icon" aria-hidden="true">✘</span> Do not</h3>
+        <p class="govuk-body">Request the removal of a pupil who left your school or college after the Spring (January) census day (15 January 2026), unless you can demonstrate a situation or circumstances similar to those described in the third bullet above.</p>
+        <p class="govuk-body">Request the removal of a pupil without your school or college's notification to the local authority.</p>
+      </div>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a removal request.</p>
+    </div>
+  </div>
+{% endblock %}

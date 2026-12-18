@@ -1,0 +1,72 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Admitted following permanent exclusion" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+  <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a>
+          </li>
+        </ol>
+        </nav>  
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Admitted following permanent exclusion</h1>
+      <p class="govuk-body">If you admit a pupil who was permanently excluded from another state-funded school after 1 September 2024, you can request for them to be removed from your school's performance measures.</p>
+
+      <p class="govuk-body"><strong>Important:</strong> do not submit a request for a pupil who was permanently excluded before 1 September 2024, as it will be rejected.</p>
+
+      <h2 class="govuk-heading-m">Evidence you must provide</h2>
+      <p class="govuk-body">You must provide all the following information and evidence, or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>DfE number of the excluding school</li>
+        <li>date of exclusion (must be after 1 September 2024)</li>
+        <li>evidence to support your request, such as a letter from the headteacher notifying the parent or guardian of the permanent exclusion</li>
+      </ul>
+
+      <h2 class="govuk-heading-m">Recommendations for raising a request</h2>
+      <p class="govuk-body">Here are some recommendations when submitting a pupil removal request under this category.</p>
+      <div class="cypmd-do">
+        <h3 class="govuk-heading-s cypmd-do__title"><span class="cypmd-do__icon" aria-hidden="true">✔</span> Do</h3>
+        <p class="govuk-body">Ensure that the information or evidence shows that the pupil was permanently excluded after 1 September 2024 and admitted to your school after this date.</p>
+        <p class="govuk-body">Provide a copy of the permanent exclusion notification to the parent or carer, dated after 1 September 2024, from the headteacher or principal of the excluding school.</p>
+        <p class="govuk-body">Provide a copy of any meeting notes, if applicable, confirming that the pupil was permanently excluded from the previous school after 1 September 2024, and confirmation of a place and start date at your school after 1 September 2024.</p>
+      </div>
+      <div class="cypmd-dont govuk-!-margin-top-6">
+        <h3 class="govuk-heading-s cypmd-dont__title"><span class="cypmd-dont__icon" aria-hidden="true">✘</span> Do not</h3>
+        <p class="govuk-body">Request the removal of a pupil who was permanently excluded before 1 September 2024.</p>
+      </div>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a removal request.</p>
+    </div>
+  </div>
+{% endblock %}

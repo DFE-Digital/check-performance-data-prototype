@@ -1,0 +1,148 @@
+{% extends "guidance-restructure-V1/main-after-login.html" %}
+
+{% set pageName = "Dual registered or moved school" %}
+{% set currentPage = "guidance" %}
+
+{% block beforeContent %}
+ <!-- Breadcrumb nav -->
+ <div class="govuk-width-container govuk-grid-row">
+    <div class="backbuttonstyle">
+    <!--<div class="govuk-grid-row">-->
+      <nav class="govuk-breadcrumbs cpb-breadcrumbs" aria-label="Breadcrumb">
+        <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/landing">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/guidance">Guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-ce">KS 4</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june">KS 4 June checking exercise guidance</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-requesting-amendments">Requesting amendments</a>
+          </li>
+        <li class="govuk-breadcrumbs__list-item" aria-current="page">
+          <a class="govuk-breadcrumbs__link" href="/guidance-restructure-V1/ks4-june-removing-pupil">Removing a pupil</a>
+          </li>
+        </ol>
+        </nav>  
+      </div>
+  </div>
+  <!-- Breadcrumb nav -->
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-one">
+      <span class="govuk-caption-xl">Key stage 4 June checking exercise guidance</span>
+      <h1 class="govuk-heading-xl">Dual registered or moved school</h1>
+      <p class="govuk-body">Dual registration means a pupil is registered at more than one setting for some or all of their education.</p>
+      <p class="govuk-body">You can also ask to remove a pupil if they have left your school to attend another school.</p>
+      <p class="govuk-body">If a dual-registered pupil appears in your pupil included CSV file, and you think the other school should be responsible, you can ask to remove them from your school's performance measures.</p>
+      <p class="govuk-body">In some cases, the local authority may have asked you to add a pupil to your roll to release funding for a place at another setting, such as a specialist or alternative provision.</p>
+      <p class="govuk-body">If the pupil has never attended your school, you must provide evidence from the local authority to confirm this.</p>
+
+      <p class="govuk-body">Before you submit a request, check these rules for dual registered pupils:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>if a pupil is dual registered at two state-funded schools, their results are counted at the main school</li>
+        <li>a dual-registered pupil is only included in performance measures once, as shown in the table below</li>
+      </ul>
+
+      <table class="govuk-table">
+        <caption class="govuk-table__caption govuk-visually-hidden">How to assign dual-registered pupils to performance measures</caption>
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th class="govuk-table__header" scope="col">Mainstream school</th>
+            <th class="govuk-table__header" scope="col">Alternative provision (AP)</th>
+            <th class="govuk-table__header" scope="col">Non-hospital special school</th>
+            <th class="govuk-table__header" scope="col">Hospital special school</th>
+            <th class="govuk-table__header" scope="col">Assign pupil to</th>
+            <th class="govuk-table__header" scope="col">Reason</th>
+          </tr>
+        </thead>
+        <tbody class="govuk-table__body">
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><span aria-hidden="true">✓</span><span class="govuk-visually-hidden">Yes</span></td>
+            <td class="govuk-table__cell"><span aria-hidden="true">✓</span><span class="govuk-visually-hidden">Yes</span></td>
+            <td class="govuk-table__cell"><span class="govuk-visually-hidden">No</span></td>
+            <td class="govuk-table__cell"><span class="govuk-visually-hidden">No</span></td>
+            <td class="govuk-table__cell">Mainstream school</td>
+            <td class="govuk-table__cell">AP performance measures are not published</td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><span aria-hidden="true">✓</span><span class="govuk-visually-hidden">Yes</span></td>
+            <td class="govuk-table__cell"><span class="govuk-visually-hidden">No</span></td>
+            <td class="govuk-table__cell"><span aria-hidden="true">✓</span><span class="govuk-visually-hidden">Yes</span></td>
+            <td class="govuk-table__cell"><span class="govuk-visually-hidden">No</span></td>
+            <td class="govuk-table__cell">School of main registration</td>
+            <td class="govuk-table__cell">Both schools' performance measures are published</td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><span aria-hidden="true">✓</span><span class="govuk-visually-hidden">Yes</span></td>
+            <td class="govuk-table__cell"><span class="govuk-visually-hidden">No</span></td>
+            <td class="govuk-table__cell"><span class="govuk-visually-hidden">No</span></td>
+            <td class="govuk-table__cell"><span aria-hidden="true">✓</span><span class="govuk-visually-hidden">Yes</span></td>
+            <td class="govuk-table__cell">Mainstream school</td>
+            <td class="govuk-table__cell">Hospital school performance measures are not published</td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><span class="govuk-visually-hidden">No</span></td>
+            <td class="govuk-table__cell"><span aria-hidden="true">✓</span><span class="govuk-visually-hidden">Yes</span></td>
+            <td class="govuk-table__cell"><span aria-hidden="true">✓</span><span class="govuk-visually-hidden">Yes</span></td>
+            <td class="govuk-table__cell"><span class="govuk-visually-hidden">No</span></td>
+            <td class="govuk-table__cell">Non-hospital special school</td>
+            <td class="govuk-table__cell">AP performance measures are not published</td>
+          </tr>
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell"><span class="govuk-visually-hidden">No</span></td>
+            <td class="govuk-table__cell"><span class="govuk-visually-hidden">No</span></td>
+            <td class="govuk-table__cell"><span aria-hidden="true">✓</span><span class="govuk-visually-hidden">Yes</span></td>
+            <td class="govuk-table__cell"><span aria-hidden="true">✓</span><span class="govuk-visually-hidden">Yes</span></td>
+            <td class="govuk-table__cell">Non-hospital special school</td>
+            <td class="govuk-table__cell">Hospital school performance measures are not published</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="govuk-inset-text">
+        <p><strong>Important:</strong> before you submit a request for a dual-registered or moved pupil:</p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li>work with the other school, as they must submit an 'add or include pupil' request during the June checking exercise; requests made after this will be rejected</li>
+          <li>the school you ask to transfer accountability to must have published KS4 results; requests for pupils who moved to a non-published KS4 school will be rejected</li>
+          <li>we will reject your request if the pupil is not added or included at another school during the June checking exercise</li>
+        </ul>
+      </div>
+
+      <p class="govuk-body">Alternative provision (AP) settings, such as pupil referral units, AP academies and some independent schools, do not have performance measures published.</p>
+      <p class="govuk-body">A pupil's results will instead count towards the mainstream or non-hospital special school they were on roll at the time of the 2026 Spring census on 15 January 2026.</p>
+
+      <h2 class="govuk-heading-m">Evidence you must provide</h2>
+      <p class="govuk-body">You must provide the following information or your request will be rejected:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>the DfE number of the school where accountability for the pupil should be transferred to</li>
+      </ul>
+
+      <p class="govuk-body">In 2025 there were 385 pupil removal requests under this category. Of those, only 4.4% were accepted and 95.6% were rejected.</p>
+
+      <h2 class="govuk-heading-m">Recommendations for raising a request</h2>
+      <p class="govuk-body">Here are some recommendations when submitting a pupil removal request under this category.</p>
+      <div class="cypmd-do">
+        <h3 class="govuk-heading-s cypmd-do__title"><span class="cypmd-do__icon" aria-hidden="true">✔</span> Do</h3>
+        <p class="govuk-body">Work with the school where the pupil should be counted for the purposes of performance measures.</p>
+        <p class="govuk-body">A corresponding request to add the pupil must be made by that school during the KS4 June checking exercise.</p>
+      </div>
+      <div class="cypmd-dont govuk-!-margin-top-6">
+        <h3 class="govuk-heading-s cypmd-dont__title"><span class="cypmd-dont__icon" aria-hidden="true">✘</span> Do not</h3>
+        <p class="govuk-body">Request the removal of a pupil if they are dual registered at a non-published school, such as a hospital special school or an alternative provision setting, including a pupil referral unit.</p>
+        <p class="govuk-body">Request the removal of a pupil if the school they have moved to is not willing to add them to its school roll.</p>
+      </div>
+
+      <h2 class="govuk-heading-m">Submit a request using Check your performance measures data</h2>
+      <p class="govuk-body">You need to <a class="govuk-link" href="https://preproduction.check-performance-data.education.gov.uk/" target="_blank" rel="noopener noreferrer">log in to Check your performance measures data</a> to submit a removal request.</p>
+    </div>
+  </div>
+{% endblock %}
